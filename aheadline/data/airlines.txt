@@ -1,0 +1,116 @@
+# IATA|ICAO|names as written in the news
+AA|AAL|American Airlines
+AC|ACA|Air Canada
+AF|AFR|Air France
+AI|AIC|Air India
+AK|AXM|AirAsia
+AM|AMX|Aeromexico|Aeroméxico
+AR|ARG|Aerolineas Argentinas|Aerolíneas Argentinas
+AS|ASA|Alaska Airlines
+AT|RAM|Royal Air Maroc
+AV|AVA|Avianca
+AY|FIN|Finnair
+AZ|ITY|ITA Airways
+B6|JBU|JetBlue
+BA|BAW|British Airways
+BI|RBA|Royal Brunei
+BR|EVA|EVA Air
+BT|BTI|airBaltic|Air Baltic
+CA|CCA|Air China
+CI|CAL|China Airlines
+CM|CMP|Copa Airlines
+CU|CUB|Cubana
+CX|CPA|Cathay Pacific
+CZ|CSN|China Southern|China Southern Airlines
+DE|CFG|Condor
+DL|DAL|Delta Air Lines|Delta Airlines|Delta
+DY|NOZ|Norwegian Air|Norwegian
+EI|EIN|Aer Lingus
+EK|UAE|Emirates
+ET|ETH|Ethiopian Airlines
+EW|EWG|Eurowings
+EY|ETD|Etihad|Etihad Airways
+F9|FFT|Frontier Airlines
+FI|ICE|Icelandair
+FJ|FJI|Fiji Airways
+FR|RYR|Ryanair
+FZ|FDB|flydubai|FlyDubai
+G9|ABY|Air Arabia
+GA|GIA|Garuda|Garuda Indonesia
+GF|GFA|Gulf Air
+HA|HAL|Hawaiian Airlines
+HO|DKH|Juneyao
+HU|CHH|Hainan Airlines
+IA|IAW|Iraqi Airways
+IB|IBE|Iberia
+IR|IRA|Iran Air
+J2|AHY|Azerbaijan Airlines|AZAL
+JL|JAL|Japan Airlines
+JQ|JST|Jetstar
+JT|LNI|Lion Air
+JU|ASL|Air Serbia
+KC|KZR|Air Astana
+KE|KAL|Korean Air
+KL|KLM|KLM
+KQ|KQA|Kenya Airways
+KU|KAC|Kuwait Airways
+LA|LAN|LATAM
+LH|DLH|Lufthansa
+LO|LOT|LOT Polish Airlines|LOT
+LX|SWR|SWISS|Swiss International Air Lines
+LY|ELY|El Al
+ME|MEA|Middle East Airlines
+MH|MAS|Malaysia Airlines
+MS|MSR|EgyptAir|Egyptair
+MU|CES|China Eastern|China Eastern Airlines
+MX|MXY|Breeze Airways
+NH|ANA|All Nippon Airways|ANA
+NK|NKS|Spirit Airlines
+NZ|ANZ|Air New Zealand
+OA|OAL|Olympic Air
+OK|CSA|Czech Airlines
+OS|AUA|Austrian Airlines|Austrian
+OZ|AAR|Asiana|Asiana Airlines
+PC|PGT|Pegasus|Pegasus Airlines
+PG|BKP|Bangkok Airways
+PK|PIA|Pakistan International Airlines|PIA
+PR|PAL|Philippine Airlines
+PS|AUI|Ukraine International Airlines
+QF|QFA|Qantas
+QR|QTR|Qatar Airways
+RJ|RJA|Royal Jordanian
+RO|ROT|TAROM|Tarom
+S7|SBI|S7 Airlines
+SA|SAA|South African Airways
+SG|SEJ|SpiceJet
+SK|SAS|SAS|Scandinavian Airlines
+SN|BEL|Brussels Airlines
+SQ|SIA|Singapore Airlines
+SU|AFL|Aeroflot
+SV|SVA|Saudia
+TG|THA|Thai Airways
+TK|THY|Turkish Airlines
+TO|TVF|Transavia France
+TP|TAP|TAP Air Portugal|TAP
+TR|TGW|Scoot
+TS|TSC|Air Transat
+TW|TWB|T'way Air
+U2|EZY|easyJet|EasyJet
+UA|UAL|United Airlines
+UL|ALK|SriLankan Airlines
+UX|AEA|Air Europa
+VA|VOZ|Virgin Australia
+VJ|VJC|VietJet|Vietjet
+VN|HVN|Vietnam Airlines
+VS|VIR|Virgin Atlantic
+VY|VLG|Vueling
+W6|WZZ|Wizz Air
+WF|WIF|Widerøe
+WN|SWA|Southwest Airlines|Southwest
+WS|WJA|WestJet
+WY|OMA|Oman Air
+X3|TUI|TUIfly
+XY|KNE|flynas
+YE|YZR|Yangtze River Express
+6E|IGO|IndiGo
+7C|JJA|Jeju Air

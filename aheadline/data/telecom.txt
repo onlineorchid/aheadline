@@ -1,0 +1,188 @@
+# Telecom operators and big services without a status page that a program can read. One line each:
+# name | country | network numbers | ticker | names in headlines (~ before a name that is also a normal word: then the headline must be about phones or internet) | group
+# The network numbers (ASN) were compared with the owner that IODA, Georgia Tech, gives for them on 29 December 2026.
+AT&T | US | 7018 | T | at&t; att | telecom
+Verizon | US | 701 6167 22394 | VZ | verizon | telecom
+T-Mobile US | US | 21928 | TMUS | t-mobile | telecom
+Comcast Xfinity | US | 7922 | CMCSA | comcast; xfinity | telecom
+Charter Spectrum | US | 20115 | CHTR | charter communications; ~Spectrum | telecom
+Cox | US | 22773 | | cox communications; ~Cox | telecom
+Lumen CenturyLink | US | 209 | LUMN | centurylink; ~Lumen | telecom
+Starlink | US | 14593 | | starlink | telecom
+Rogers | CA | 812 | RCI-B.TO | rogers communications; ~Rogers | telecom
+Bell Canada | CA | 577 | BCE.TO | bell canada; bell mobility; ~Bell | telecom
+Telus | CA | 852 | T.TO | telus | telecom
+Telmex and Telcel | MX | 8151 | AMXB.MX | telmex; telcel | telecom
+Claro Brazil | BR | 28573 | AMXB.MX | ~Claro | telecom
+Vivo Brazil | BR | 26599 27699 | VIVT3.SA | ~Vivo | telecom
+TIM Brazil | BR | 26615 | TIMS3.SA | ~TIM | telecom
+Movistar Argentina | AR | 22927 | | movistar | telecom
+Telecom Argentina | AR | 7303 | | telecom argentina; ~Personal | telecom
+Movistar Chile | CL | 7418 | | movistar | telecom
+Entel Chile | CL | 27651 | | entel | telecom
+Claro Colombia | CO | 14080 | AMXB.MX | ~Claro | telecom
+Movistar Colombia | CO | 3816 | | movistar | telecom
+CANTV | VE | 8048 | | cantv | telecom
+Etecsa | CU | 27725 | | etecsa | telecom
+Deutsche Telekom | DE | 3320 | DTE.DE | deutsche telekom; ~Telekom | telecom
+Vodafone Germany | DE | 3209 | VOD.L | vodafone | telecom
+O2 Germany | DE | 6805 | TEF.MC | o2; telefónica deutschland | telecom
+1&1 | DE | 8881 | 1U1.DE | 1&1 | telecom
+Movistar Spain | ES | 3352 | TEF.MC | movistar; telefónica; telefonica | telecom
+Vodafone Spain | ES | 12430 | | vodafone | telecom
+Orange Spain | ES | 12479 | | ~Orange; masorange | telecom
+Orange France | FR | 3215 | ORA.PA | ~Orange | telecom
+SFR | FR | 15557 | | sfr | telecom
+Free | FR | 12322 | | ~Free Mobile; ~Freebox | telecom
+Bouygues Telecom | FR | 5410 | EN.PA | bouygues telecom | telecom
+BT and EE | GB | 2856 | BT-A.L | ~BT; ~EE | telecom
+Vodafone UK | GB | 5378 | VOD.L | vodafone | telecom
+Virgin Media O2 | GB | 5089 | LBTYA | virgin media; o2 | telecom
+Sky Broadband | GB | 5607 | CMCSA | sky broadband; ~Sky Mobile | telecom
+Three UK | GB | | | ~Three | telecom
+TIM Italy | IT | 3269 | TIT.MI | telecom italia; ~TIM | telecom
+Vodafone Italy | IT | 30722 | | vodafone | telecom
+Fastweb | IT | 12874 | SCMN.SW | fastweb | telecom
+WindTre | IT | 1267 | | windtre; wind tre | telecom
+KPN | NL | 1136 | KPN.AS | kpn | telecom
+Ziggo | NL | 33915 | LBTYA | ziggo; vodafone | telecom
+Odido | NL | 50266 | | odido | telecom
+Proximus | BE | 5432 | PROX.BR | proximus | telecom
+Telenet | BE | 6848 | LBTYA | telenet | telecom
+Swisscom | CH | 3303 | SCMN.SW | swisscom | telecom
+Sunrise | CH | 6730 | | ~Sunrise | telecom
+A1 Austria | AT | 8447 | TKA.VI | a1 telekom; ~A1 | telecom
+Magenta Austria | AT | 8412 | DTE.DE | ~Magenta | telecom
+Orange Polska | PL | 5617 | OPL.WA | ~Orange | telecom
+Play | PL | 39603 | | ~Play | telecom
+T-Mobile Polska | PL | 12912 | DTE.DE | t-mobile | telecom
+O2 Czech Republic | CZ | 5610 | | o2 | telecom
+Telia | SE | 3301 | TELIA.ST | telia | telecom
+Tele2 | SE | 1257 | TEL2-B.ST | tele2 | telecom
+Telenor | NO | 2119 | TEL.OL | telenor | telecom
+Elisa | FI | 719 | ELISA.HE | ~Elisa | telecom
+DNA Finland | FI | 16086 | TEL.OL | ~DNA | telecom
+TDC | DK | 3292 | | tdc net; ~TDC | telecom
+MEO | PT | 3243 | | ~MEO; altice portugal | telecom
+NOS | PT | 2860 | NOS.LS | ~NOS | telecom
+Vodafone Portugal | PT | 12353 | VOD.L | vodafone | telecom
+Cosmote | GR | 6799 | HTO.AT | cosmote; ote group | telecom
+Vodafone Romania | RO | 12302 | | vodafone | telecom
+Digi Romania | RO | 8708 | DIGI.RO | ~Digi | telecom
+Türk Telekom | TR | 9121 | TTKOM.IS | türk telekom; turk telekom | telecom
+Turkcell | TR | 16135 | TCELL.IS | turkcell | telecom
+Kyivstar | UA | 15895 | | kyivstar | telecom
+Ukrtelecom | UA | 6849 | | ukrtelecom | telecom
+Rostelecom | RU | 12389 | | rostelecom | telecom
+MTS Russia | RU | 8359 | | ~MTS | telecom
+China Telecom | CN | 4134 | 0728.HK | china telecom | telecom
+China Unicom | CN | 4837 | 0762.HK | china unicom | telecom
+China Mobile | CN | 9808 | 0941.HK | china mobile | telecom
+NTT Docomo | JP | 4713 | 9432.T | docomo; ntt | telecom
+KDDI au | JP | 2516 | 9433.T | kddi | telecom
+SoftBank | JP | 17676 | 9434.T | ~SoftBank | telecom
+Rakuten Mobile | JP | 138384 | 4755.T | rakuten mobile | telecom
+KT | KR | 4766 | 030200.KS | korea telecom; ~KT | telecom
+SK Telecom | KR | 9318 | 017670.KS | sk telecom; sk broadband | telecom
+LG Uplus | KR | 3786 | 032640.KS | lg uplus | telecom
+Chunghwa Telecom | TW | 3462 | 2412.TW | chunghwa telecom | telecom
+Jio | IN | 55836 | RELIANCE.NS | jio | telecom
+Airtel | IN | 45609 24560 | BHARTIARTL.NS | airtel | telecom
+BSNL | IN | 9829 | | bsnl | telecom
+Vodafone Idea | IN | 38266 | IDEA.NS | vodafone idea; ~Vi | telecom
+Telkom Indonesia | ID | 7713 | TLKM.JK | telkomsel; telkom indonesia; indihome | telecom
+Singtel | SG | 9506 | Z74.SI | singtel | telecom
+StarHub | SG | 4657 | CC3.SI | starhub | telecom
+Globe | PH | 4775 132199 | GLO.PS | globe telecom; ~Globe | telecom
+PLDT | PH | 9299 | TEL.PS | pldt | telecom
+AIS Thailand | TH | 131445 | ADVANC.BK | ~AIS | telecom
+True | TH | 7470 17552 | TRUE.BK | true corporation | telecom
+Viettel | VN | 7552 | | viettel | telecom
+VNPT | VN | 45899 | | vnpt | telecom
+TM Malaysia | MY | 4788 | 4863.KL | telekom malaysia; unifi | telecom
+Maxis | MY | 9534 | 6012.KL | maxis | telecom
+Telstra | AU | 1221 | TLS.AX | telstra | telecom
+Optus | AU | 4804 7474 | Z74.SI | optus | telecom
+TPG and Vodafone Australia | AU | 7545 133612 | TPG.AX | tpg telecom; vodafone | telecom
+Spark | NZ | 4771 | SPK.NZ | spark nz; ~Spark | telecom
+PTCL | PK | 17557 | | ptcl | telecom
+Grameenphone | BD | | | grameenphone | telecom
+Dialog | LK | 18001 | | dialog axiata | telecom
+stc | SA | 25019 39891 | 7010.SR | saudi telecom; ~stc | telecom
+e& (Etisalat) | AE | 5384 | EAND.AE | etisalat | telecom
+du | AE | 15802 | DU.AE | ~du | telecom
+Telecom Egypt | EG | 8452 | ETEL.CA | telecom egypt | telecom
+TCI Iran | IR | 58224 | | iran telecommunication | telecom
+Irancell | IR | 44244 | | irancell | telecom
+MCI Iran | IR | 197207 | | hamrah-e avval; hamrah aval | telecom
+Bezeq | IL | 8551 | BEZQ.TA | bezeq | telecom
+Ooredoo Qatar | QA | 8781 | ORDS.QA | ooredoo | telecom
+MTN South Africa | ZA | 16637 | MTN.JO | mtn | telecom
+Vodacom | ZA | 29975 | VOD.JO | vodacom | telecom
+Telkom South Africa | ZA | 37457 | TKG.JO | telkom | telecom
+MTN Nigeria | NG | 29465 | | mtn | telecom
+Safaricom | KE | 33771 37061 | | safaricom | telecom
+Ethio Telecom | ET | 24757 | | ethio telecom | telecom
+Maroc Telecom | MA | 36903 | | maroc telecom | telecom
+Sudatel | SD | 15706 | | sudatel | telecom
+Netskope | | | NTSK | netskope | security
+CrowdStrike | | | CRWD | crowdstrike | security
+Fortinet | | | FTNT | fortinet; fortigate | security
+Proofpoint | | | | proofpoint | security
+1Password | | | | 1password | security
+LastPass | | | | lastpass | security
+Fastly | | | FSLY | fastly | cloud
+Hetzner | | | | hetzner | cloud
+OVHcloud | | | OVH.PA | ovhcloud; ovh | cloud
+IBM Cloud | | | IBM | ibm cloud | cloud
+SAP | | | SAP.DE | sap cloud; ~SAP | work
+Workday | | | WDAY | ~Workday | work
+ServiceNow | | | NOW | servicenow | work
+Adyen | | | ADYEN.AS | adyen | pay
+PayPal | | | PYPL | paypal | pay
+Klarna | | | KLAR | klarna | pay
+Visa | | | V | visa network; ~Visa | pay
+Mastercard | | | MA | mastercard | pay
+Apple Pay | | | AAPL | apple pay | pay
+Coinbase | | | COIN | coinbase | pay
+Worldline | | | WLN.PA | worldline | pay
+Apple services | | | AAPL | icloud; app store | consumer
+WhatsApp | | | META | whatsapp | consumer
+Instagram | | | META | instagram | consumer
+Facebook | | | META | facebook | consumer
+X | | | | twitter; elon musk's x; platform x | consumer
+TikTok | | | | tiktok | consumer
+YouTube | | | GOOGL | youtube | consumer
+Gmail | | | GOOGL | gmail; google maps; google workspace | consumer
+Netflix | | | NFLX | netflix | consumer
+Spotify | | | SPOT | spotify | consumer
+PlayStation Network | | | SONY | playstation network; psn | consumer
+Xbox Live | | | MSFT | xbox live; ~Xbox | consumer
+Steam | | | | ~Steam | consumer
+Amazon shop | | | AMZN | amazon.com; amazon website; amazon app | consumer
+# These have a status page of their own. Headlines and searches can be ahead of it.
+AWS | | | AMZN | aws; amazon web services | page
+Azure | | | MSFT | azure | page
+Google Cloud | | | GOOGL | google cloud | page
+Cloudflare | | | NET | cloudflare | page
+Akamai | | | AKAM | akamai | page
+Oracle Cloud | | | ORCL | oracle cloud | page
+Snowflake | | | SNOW | ~Snowflake | page
+Okta | | | OKTA | okta | page
+Zscaler | | | ZS | zscaler | page
+Palo Alto Networks | | | PANW | palo alto networks | page
+SentinelOne | | | S | sentinelone | page
+Microsoft 365 | | | MSFT | microsoft 365; office 365; microsoft teams; microsoft outlook; ~Outlook; ~Teams | page
+Salesforce | | | CRM | salesforce | page
+Slack | | | CRM | ~Slack | page
+Zoom | | | ZM | ~Zoom | page
+Dropbox | | | DBX | dropbox | page
+Canva | | | | canva | page
+Shopify | | | SHOP | shopify | page
+Stripe | | | | ~Stripe | page
+GitHub | | | MSFT | github | page
+OpenAI | | | | openai; chatgpt | page
+Claude | | | ANT | claude ai; anthropic's claude; ~Claude | page
+Discord | | | | discord | page
+Reddit | | | RDDT | reddit | page
+Epic Games | | | | epic games; fortnite | page

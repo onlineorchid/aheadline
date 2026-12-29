@@ -1,0 +1,189 @@
+# Families, people, family offices and capital firms. One line each:
+# name | kind | country | who stands behind it | what it does | large stakes, in percent of the company, rounded, ? = size not known | source: Wikipedia article or web page | number at Wikidata, if the article is about the owner and not about what is owned | number at the SEC | other names in headlines (~ before a name that is also a normal word)
+# This is a starter list from general knowledge, late 2026. Aheadline renews it once a quarter from Wikidata and from filings at the SEC, and says beside each value where it comes from.
+Pontegadea | family office | ES | Amancio Ortega | Holds the money of the founder of Inditex: offices and shops in large cities, energy and telecom networks | ITX.MC 59; RED.MC 5; ENG.MC 5; RENE.LS 12 | Amancio Ortega | Q29279 |  | amancio ortega; pontegadea
+Agache (Arnault family) | family | FR | Bernard Arnault and his five children | Controls LVMH, the largest luxury group | MC.PA 49; CDI.PA 98 | Bernard Arnault | Q32055 |  | bernard arnault; arnault family; ~Agache
+Mousse Partners | family office | FR | Alain and Gérard Wertheimer | Money of the owners of Chanel | Chanel 100 | Alain Wertheimer | Q557074 |  | mousse partners; wertheimer
+Groupe Artémis | holding | FR | François Pinault and family | Controls Kering, owns Christie's and the talent agency CAA | KER.PA 42; Christie's 100 | Groupe Artémis | Q2866000 |  | artémis; artemis; pinault
+Hermès family (H51) | family | FR | Descendants of Thierry Hermès | Pooled its shares so that nobody can buy Hermès | RMS.PA 67 | Hermès |  |  | hermès family
+Téthys | family office | FR | Françoise Bettencourt Meyers | Largest owner of L'Oréal | OR.PA 35 | Françoise Bettencourt Meyers | Q516720 |  | bettencourt; téthys; tethys
+Mulliez family | family | FR | More than 800 members | Auchan, Decathlon, Leroy Merlin, Kiabi | Decathlon ?; Auchan ? | Gérard Mulliez |  |  | mulliez
+Ramsbury Invest | family office | SE | Stefan Persson and family | Controls H&M | HM-B.ST 65 | Stefan Persson (magnate) | Q732202 |  | ramsbury; stefan persson
+Heartland (Holch Povlsen) | family | DK | Anders Holch Povlsen | Owns Bestseller (Jack & Jones, Vero Moda), stakes in online fashion | ZAL.DE 10; ASC.L 28; Bestseller 100 | Anders Holch Povlsen | Q19667535 |  | holch povlsen; ~Heartland
+Yanai family | family | JP | Tadashi Yanai | Founder of Uniqlo | 9983.T 40 | Tadashi Yanai | Q3276951 |  | tadashi yanai
+Otto family | family | DE | Michael and Benjamin Otto | Otto Group, About You until its sale to Zalando | Otto Group ? | Otto GmbH |  |  | michael otto; otto group
+Frasers Group (Mike Ashley) | person | GB | Mike Ashley | Buys stakes in fashion and retail | FRAS.L 73 | Mike Ashley (businessman) | Q554077 |  | mike ashley
+Anta Sports | holding | CN | Ding Shizhong and family | Sportswear group that buys Western brands | AS 40; PUM.DE 29 | Anta Sports | Q4653060 |  | ~Anta
+Mayhoola | sovereign fund | QA | Royal family of Qatar | Luxury fashion: Valentino, Balmain | Valentino 70; Balmain ? | Mayhoola for Investments | Q30686751 |  | mayhoola
+Authentic Brands Group | holding | US | Jamie Salter, with BlackRock and others | Owns names such as Reebok, Champion and Guess rights | Reebok 100; Champion 100 | Authentic Brands Group | Q17004742 |  | authentic brands
+L Catterton | private equity | US | Backed by LVMH and the Arnault family | Consumer brands | BIRK 60 | L Catterton | Q5054083 |  | l catterton
+Prada and Bertelli family | family | IT | Miuccia Prada, Patrizio Bertelli | Controls Prada, which owns Versace since 2025 | 1913.HK 80 | Miuccia Prada | Q242342 |  | bertelli
+Edizione | holding | IT | Benetton family | Motorways, airports, catering, Benetton | Mundys 57; AVOL.SW 22 | Edizione | Q693572 |  | edizione; benetton family
+Delfin | holding | LU | Heirs of Leonardo Del Vecchio | Controls EssilorLuxottica, stakes in Italian banks | EL.PA 32; G.MI 10; BMPS.MI 17; UCG.MI 3 | Leonardo Del Vecchio | Q967021 |  | del vecchio; ~Delfin
+Rupert family | family | ZA | Johann Rupert | Controls Richemont with half of the votes | CFR.SW 10; RNI.AS 25 | Johann Rupert | Q6216224 |  | johann rupert
+Hayek family | family | CH | Nick and Nayla Hayek | Controls Swatch Group | UHR.SW 25 | Nick Hayek Jr. | Q117407 |  | hayek
+Swoosh (Knight family) | family | US | Phil and Travis Knight | Controls Nike | NKE 20 | Phil Knight | Q557305 |  | phil knight
+Lauder family | family | US | Descendants of Estée Lauder | Controls Estée Lauder with most of the votes | EL 35 | Leonard Lauder | Q6525484 |  | lauder family
+Ralph Lauren family | family | US | Ralph Lauren | Controls Ralph Lauren with most of the votes | RL 35 | Ralph Lauren | Q296647 |  | 
+Exor | holding | NL | Agnelli and Elkann family | Ferrari, Stellantis, CNH, Juventus, The Economist | RACE 20; STLA 15; CNH 27; PHIA.AS 19; JUVE.MI 65 | Exor (company) | Q1384140 |  | exor; agnelli; elkann
+Quandt and Klatten family | family | DE | Stefan Quandt, Susanne Klatten | Almost half of BMW | BMW.DE 49 | Quandt family | Q21452253 |  | quandt; klatten
+Porsche and Piëch families | family | AT | Wolfgang Porsche and relatives | Control Volkswagen through Porsche SE | PAH3.DE 50 | Porsche SE | Q2104551 |  | piëch; porsche family
+Kühne Holding | family office | CH | Klaus-Michael Kühne | Logistics and transport | KNIN.SW 55; HLAG.DE 30; LHA.DE 20; BNR.DE 15 | Klaus-Michael Kühne | Q97739 |  | kühne holding; klaus-michael kühne
+Schwarz family | foundation | DE | Dieter Schwarz | Lidl and Kaufland | Lidl 100; Kaufland 100 | Dieter Schwarz | Q78308 |  | dieter schwarz
+Albrecht families | family | DE | Heirs of Karl and Theo Albrecht | Aldi Nord, Aldi Süd, Trader Joe's | Aldi 100 | Aldi |  |  | albrecht family
+JAB Holding | holding | LU | Reimann family | Coffee, drinks, beauty, insurance | JDEP.AS 68; COTY 53; KDP 4 | JAB Holding Company | Q1691896 |  | jab holding; reimann
+Henkel family | family | DE | Descendants of Fritz Henkel | Most of the votes in Henkel | HEN3.DE 62 | Henkel |  |  | henkel family
+Merck family | family | DE | E. Merck KG | Owns most of the German Merck | MRK.DE 70 | Merck Group |  |  | merck family
+Haniel | holding | DE | Haniel family | Buys and develops mid-sized firms | Takkt 65 | Franz Haniel & Cie. | Q320785 |  | haniel
+SAP founders | person | DE | Hasso Plattner, Dietmar Hopp, Klaus Tschira's foundation | Founders of SAP | SAP.DE 15 | Hasso Plattner | Q71074 |  | hasso plattner; dietmar hopp
+Oetker family | family | DE | Descendants of August Oetker | Food, beer, hotels, Flaschenpost | Dr. Oetker 100 | Oetker-Gruppe |  |  | oetker family
+Strüngmann family | family office | DE | Andreas and Thomas Strüngmann | Athos, money of the Hexal founders | BNTX 42 | Andreas Strüngmann | Q4755637 |  | strüngmann; ~Athos
+Hoffmann and Oeri families | family | CH | Descendants of Fritz Hoffmann-La Roche | Most of the votes in Roche | ROG.SW 65 | Roche |  |  | roche family; oeri
+Blocher family | family | CH | Magdalena Martullo-Blocher | Ems-Chemie | EMSN.SW 70 | Magdalena Martullo-Blocher | Q1883801 |  | blocher
+Investor AB (Wallenberg) | holding | SE | Wallenberg family | Largest owner of many Nordic industrial groups | ABBN.SW 14; ATCO-A.ST 17; AZN.L 3; SEB-A.ST 21; ERIC-B.ST 9; SAAB-B.ST 30; EPI-A.ST 17; ELUX-B.ST 18; NDAQ 10; SOBI.ST 34; WRT1V.HE 18; HUSQ-B.ST 17 | Investor AB | Q1671804 |  | investor ab; wallenberg
+Industrivärden | holding | SE | Lundberg and Handelsbanken sphere | Swedish industry and banks | VOLV-B.ST 9; SAND.ST 14; SHB-A.ST 11; ESSITY-B.ST 11; SCA-B.ST 10; ERIC-B.ST 3; SKA-B.ST 8 | https://www.industrivarden.se |  |  | industrivärden
+Kinnevik | holding | SE | Stenbeck family | Growth companies in health and software | ? | Kinnevik AB | Q4994121 |  | kinnevik
+Latour | holding | SE | Douglas family | Security and industry | ASSA-B.ST 10; SECU-B.ST 11 | Investment AB Latour | Q6060753 |  | ~Latour
+Ingka and Interogo | foundation | NL | Founded by Ingvar Kamprad | Own IKEA's shops and its brand | IKEA 100 | INGKA Holding | Q47508300 |  | ingka; interogo
+Rausing family | family | SE | Tetra Laval | Packaging and food machines | ALFA.ST 29; Tetra Pak 100 | Tetra Laval | Q3519156 |  | rausing; tetra laval
+A.P. Møller Holding | holding | DK | Mærsk Mc-Kinney Møller family and foundation | Controls Maersk | MAERSK-B.CO 42; DANSKE.CO 21 | https://www.apmoller.com |  |  | a.p. moller holding
+Novo Holdings | foundation | DK | Novo Nordisk Foundation | Controls Novo Nordisk, one of the largest health investors | NOVO-B.CO 28; NSIS-B.CO 26 | Novo Holdings A/S | Q17513197 |  | novo holdings
+Kirkbi | family office | DK | Kirk Kristiansen family | LEGO, half of Merlin (Legoland) | LEGO 75; Merlin Entertainments 48 | Kirkbi | Q12321895 |  | kirkbi
+Carlsberg Foundation | foundation | DK |  | Controls Carlsberg | CARL-B.CO 30 | Carlsberg Foundation | Q1043358 |  | 
+Heineken family | family | NL | Charlene de Carvalho-Heineken | Controls Heineken through Heineken Holding | HEIA.AS 23 | Charlene de Carvalho-Heineken | Q462398 |  | carvalho-heineken
+HAL Investments | holding | NL | Van der Vorm family | Shipping, dredging, building materials, tanks | VPK.AS 51; Boskalis 100 | HAL Investments | Q1921591 |  | hal investments; hal trust
+Groupe Bruxelles Lambert | holding | BE | Frère and Desmarais families | Large European stakes | SGSN.SW 15; RI.PA 7; NK.PA 55; UMI.BR 16 | Groupe Bruxelles Lambert | Q972966 |  | bruxelles lambert; ~GBL
+Sofina | holding | BE | Boël family | Growth and consumer firms worldwide | ? | Sofina | Q1142890 |  | sofina
+Power Corporation | holding | CA | Desmarais family | Insurance and funds | GWO.TO 68; IGM.TO 62 | Power Corporation of Canada | Q908444 |  | power corporation; desmarais
+3G Capital | private equity | BR | Jorge Paulo Lemann, Carlos Sicupira, Marcel Telles | Buys consumer brands; owns Skechers since 2025 | QSR 27; Skechers 80 | 3G Capital | Q609766 |  | 3g capital; lemann
+Bolloré family | family | FR | Vincent Bolloré and sons | Media, music, formerly logistics | BOL.PA 68; VIV.PA 30; UMG.AS 18; CAN.L 30; HAVAS.AS 30 | Vincent Bolloré | Q721491 |  | bolloré; bollore
+Dassault family | family | FR | Groupe Industriel Marcel Dassault | Jets, software, Le Figaro | AM.PA 66; DSY.PA 40; HO.PA 27 | Groupe Dassault | Q1434948 |  | dassault family
+Bouygues family | family | FR | Martin and Olivier Bouygues | Building, telecom, TV | EN.PA 28 | Martin Bouygues | Q680669 |  | 
+Xavier Niel | person | FR |  | Founder of Free; telecom and media | TEL2-B.ST 20; URW.PA 25; Iliad ? | Xavier Niel | Q1450891 |  | xavier niel; iliad
+Patrick Drahi | person | IL |  | Altice, SFR, Sotheby's | Altice 100; Sotheby's ? | Patrick Drahi | Q15714038 |  | patrick drahi; altice
+EP Group (Křetínský) | holding | CZ | Daniel Křetínský | Energy, post and retail | B4B.DE 50; CO.PA 53; SBRY.L 10; Royal Mail 100 | Daniel Křetínský | Q11774225 |  | křetínský; kretinsky; ep group
+PPF Group | holding | CZ | Kellner family | Telecom, media, finance | PNL.AS 28 | PPF Group | Q1979720 |  | ~PPF; kellner family
+Fininvest | holding | IT | Berlusconi family | Television and finance | MFEB.MI 48; BMED.MI 30 | Fininvest | Q1417245 |  | fininvest
+Caltagirone group | holding | IT | Francesco Gaetano Caltagirone | Building, media, stakes in Italian finance | G.MI 7; BMPS.MI 10 | Francesco Gaetano Caltagirone | Q1424963 |  | caltagirone
+Ferrero | family | LU | Giovanni Ferrero | Nutella, WK Kellogg since 2025 | Ferrero 100 | Giovanni Ferrero | Q3767222 |  | giovanni ferrero
+March family | holding | ES | Banca March, Corporación Financiera Alba | Spanish industry | ACX.MC 19 | Corporación Financiera Alba | Q5788912 |  | corporación financiera alba
+Criteria Caixa | foundation | ES | La Caixa foundation | Largest Spanish industrial holding | CABK.MC 31; NTGY.MC 27; TEF.MC 10; CLNX.MC 5; ACS.MC 9 | https://www.criteriacaixa.com |  |  | ~Criteria; criteriacaixa
+Carlos Slim | family | MX | Slim family, Grupo Carso | Telecom, building, oil | AMXB.MX 60; GCARSOA1.MX 80; FCC.MC 80 | Carlos Slim | Q170419 |  | carlos slim; grupo carso
+Luksic family | family | CL | Andrónico and Jean-Paul Luksic | Copper, shipping, beer, banks | ANTO.L 65 | Andrónico Luksic Craig | Q5676293 |  | luksic
+J&F (Batista brothers) | holding | BR | Joesley and Wesley Batista | Meat, energy, pulp | JBS 48 | J&F Investimentos | Q18466384 |  | j&f; batista brothers
+Mukesh Ambani | family | IN |  | Oil, telecom and retail in India | RELIANCE.NS 50 | Mukesh Ambani | Q298547 |  | ambani
+Adani family | family | IN | Gautam Adani | Ports, power, airports | ADANIENT.NS 74; ADANIPORTS.NS 66 | Gautam Adani | Q5527865 |  | adani
+Tata Sons | holding | IN | Tata Trusts | Software, steel, cars, watches, Zara's partner in India | TCS.NS 72; TMPV.NS 43; TATASTEEL.NS 33; TITAN.NS 25; TRENT.NS 37 | Tata Sons | Q2377884 |  | tata sons; tata trusts
+Aditya Birla Group | holding | IN | Kumar Mangalam Birla | Aluminium, cement, fibres, fashion | HINDALCO.NS 35; GRASIM.NS 43; IDEA.NS 6 | Aditya Birla Group | Q357600 |  | aditya birla
+Mittal family | family | GB | Lakshmi Mittal | Steel | MT.AS 40 | Lakshmi Mittal | Q191311 |  | lakshmi mittal
+Li Ka-shing family | family | HK | Li Ka-shing, Victor Li | Ports, shops (Watsons), networks, property | 0001.HK 30; 1113.HK 48 | Li Ka-shing | Q20151 |  | li ka-shing; ck hutchison
+Lee family (Samsung) | family | KR | Lee Jae-yong | Controls Samsung through a web of stakes | 005930.KS 5 | Lee Jae-yong | Q624109 |  | lee jae-yong
+Kuok family | family | MY | Robert Kuok | Palm oil, sugar, hotels, shipping | F34.SI 18 | Robert Kuok | Q2121595 |  | robert kuok
+Pony Ma | person | CN | Ma Huateng | Founder of Tencent | 0700.HK 8 | Ma Huateng | Q1739008 |  | pony ma
+Colin Huang | person | CN |  | Founder of Temu's parent PDD | PDD 25 | Colin Huang | Q55846513 |  | colin huang
+Zhang Yiming | person | CN |  | Founder of ByteDance (TikTok) | ByteDance 20 | Zhang Yiming | Q63306804 |  | zhang yiming
+Geely Holding (Li Shufu) | holding | CN | Li Shufu | Cars: Geely, Volvo, Polestar, Lotus | 0175.HK 39; VOLCAR-B.ST 79; VOLV-B.ST ? | Geely Holding | Q739000 |  | li shufu; geely holding
+Masayoshi Son | person | JP |  | Founder of SoftBank | 9984.T 29 | Masayoshi Son | Q717038 |  | masayoshi son
+SoftBank Group | holding | JP | Masayoshi Son | Technology, artificial intelligence | ARM 87; 9434.T 40; OpenAI 11 | SoftBank Group | Q201653 |  | softbank group; softbank vision
+Prosus and Naspers | holding | NL |  | Largest owner of Tencent; food delivery | 0700.HK 23; Just Eat Takeaway 100 | Prosus | Q67389109 |  | prosus; naspers
+Tencent Holdings | holding | CN |  | Also one of the largest investors in games and apps | SPOT 8; SE 18; UBI.PA 10; Riot Games 100 | Tencent | Q860580 |  | 
+Hancock Prospecting | family office | AU | Gina Rinehart | Iron ore, rare earths, farms | MP 8; LYC.AX 8 | Gina Rinehart | Q242982 |  | gina rinehart; hancock prospecting
+Andrew Forrest | family | AU | Tattarang | Iron ore and green energy | FMG.AX 36 | Andrew Forrest | Q504773 |  | andrew forrest; tattarang
+Murdoch family | family | US | Lachlan Murdoch | News media; the percentages are votes | FOXA 40; NWSA 40 | Lachlan Murdoch | Q3215817 |  | murdoch
+Berkshire Hathaway | holding | US | Warren Buffett, since 2026 led by Greg Abel | Insurance, rail, energy and one of the largest share portfolios | AXP 22; KO 9; OXY 27; KHC 27; CVX 6; 8058.T 10; 8031.T 10; 8001.T 10 | Berkshire Hathaway | Q217583 | 1067983 | berkshire hathaway; berkshire; warren buffett; greg abel
+Jeff Bezos | person | US | Bezos Expeditions | Founder of Amazon; space and newspapers | AMZN 8; Blue Origin 100; Washington Post 100 | Jeff Bezos | Q312556 |  | jeff bezos; bezos expeditions
+Elon Musk | person | US |  | Cars, rockets, artificial intelligence | TSLA 15; SPCX 40 | Elon Musk | Q317521 |  | elon musk
+Mark Zuckerberg | person | US |  | Controls Meta with most of the votes | META 13 | Mark Zuckerberg | Q36215 |  | mark zuckerberg
+Larry Ellison and family | person | US | Larry and David Ellison | Oracle, Paramount | ORCL 40; PSKY 50 | Larry Ellison | Q92759 |  | larry ellison; david ellison
+Larry Page and Sergey Brin | person | US |  | Control Alphabet with about half of the votes | GOOGL 12 | Larry Page | Q4934 |  | larry page; sergey brin
+Jensen Huang | person | US |  | Founder of Nvidia | NVDA 3 | Jensen Huang | Q305177 |  | jensen huang
+Michael Dell | person | US | BDT & MSD | Dell and stakes in family firms | DELL 40 | Michael Dell | Q218630 |  | michael dell; bdt & msd
+Steve Ballmer | person | US |  | Former head of Microsoft | MSFT 4 | Steve Ballmer | Q181162 |  | steve ballmer
+Cascade Investment | family office | US | Bill Gates | Canadian rail, farmland, waste, hotels | CNI 9; DE 7; FMX ? | Cascade Investment | Q4206709 |  | cascade investment; bill gates
+Gates Foundation Trust | foundation | US | Bill Gates | Money of the Gates Foundation |  | Gates Foundation | Q655286 | 1166559 | gates foundation
+Emerson Collective | family office | US | Laurene Powell Jobs | Media, education, start-ups | The Atlantic ? | Emerson Collective | Q39086631 |  | emerson collective; powell jobs
+Walton Enterprises | family office | US | Rob, Jim and Alice Walton | Controls Walmart | WMT 45 | Walton family | Q2269313 |  | walton family; walton enterprises
+Pritzker family | family | US |  | Hyatt and industry | H 50 | Pritzker family | Q18222061 |  | pritzker family
+Koch | holding | US | Koch family | Oil, chemicals, paper, fertiliser | Koch, Inc. 84 | Koch, Inc. | Q1496384 |  | koch industries; koch inc
+Peter Thiel | person | US | Founders Fund | Early investor in Facebook, Palantir and SpaceX | PLTR 4 | Peter Thiel | Q705525 |  | peter thiel; founders fund
+Soros Fund Management | family office | US | George and Alexander Soros | Money of the Soros family and its foundation |  | Soros Fund Management | Q200816 | 1029160 | soros fund; george soros
+Duquesne Family Office | family office | US | Stanley Druckenmiller | Known for early bets on large trends |  | Stanley Druckenmiller | Q7599568 | 1536411 | duquesne; druckenmiller
+Scion Asset Management | hedge fund | US | Michael Burry | Bet against US mortgages in 2008; closed to outside money in 2025 |  | Michael Burry | Q6828961 | 1649339 | michael burry; scion asset
+Bridgewater | hedge fund | US | Founded by Ray Dalio | One of the largest hedge funds, bets on economies |  | Bridgewater Associates | Q652431 | 1350694 | bridgewater; ray dalio
+Citadel | hedge fund | US | Ken Griffin | Trading and market making |  | Citadel LLC | Q2974366 | 1423053 | ken griffin; ~Citadel
+Millennium Management | hedge fund | US | Israel Englander | Hundreds of trading teams |  | Millennium Management, LLC | Q65089884 | 1273087 | millennium management
+Renaissance Technologies | hedge fund | US | Founded by Jim Simons | Trades by formulas |  | Renaissance Technologies | Q3424738 | 1037389 | renaissance technologies
+Two Sigma | hedge fund | US | David Siegel, John Overdeck | Trades by formulas |  | Two Sigma | Q18355352 | 1179392 | two sigma
+D. E. Shaw | hedge fund | US | David Shaw | Trades by formulas |  | D. E. Shaw & Co. | Q1151402 | 1009207 | d.e. shaw; d. e. shaw
+Point72 | hedge fund | US | Steve Cohen | Shares and trading |  | Point72 Asset Management | Q2204741 | 1603466 | point72; steve cohen
+Elliott | hedge fund | US | Paul Singer | Buys stakes and demands change |  | Elliott Investment Management | Q5365696 | 1791786 | elliott management; elliott investment; paul singer
+Pershing Square | hedge fund | US | Bill Ackman | Few large bets, speaks up in public | UMG.AS 5; HHH 47 | Pershing Square Capital Management | Q7170181 | 1336528 | pershing square; ackman
+Third Point | hedge fund | US | Dan Loeb | Buys stakes and demands change |  | Third Point | Q17164492 | 1040273 | third point; dan loeb
+Icahn Enterprises | holding | US | Carl Icahn | Buys stakes and demands change | IEP 86; CVI 70 | Icahn Enterprises | Q5985017 | 921669 | icahn
+Trian | hedge fund | US | Nelson Peltz | Consumer firms |  | Trian Partners | Q123687667 | 1345471 | trian; peltz
+Starboard Value | hedge fund | US | Jeff Smith | Buys stakes and demands change |  | Starboard Value | Q48977598 | 1517137 | starboard value
+ValueAct | hedge fund | US | Mason Morfit | Quiet work with managements |  | ValueAct Capital | Q22032185 | 1418814 | valueact
+Appaloosa | hedge fund | US | David Tepper | Large bets on banks, chips and China |  | Appaloosa Management | Q4780897 | 1656456 | appaloosa; david tepper
+Baupost | hedge fund | US | Seth Klarman | Buys what is cheap |  | Baupost Group | Q4873568 | 1061768 | baupost; klarman
+Tiger Global | hedge fund | US | Chase Coleman | Technology, also private |  | Tiger Global Management | Q95413215 | 1167483 | tiger global
+Coatue | hedge fund | US | Philippe Laffont | Technology |  | Coatue Management | Q25245629 | 1135730 | coatue
+Viking Global | hedge fund | US | Andreas Halvorsen | Shares worldwide |  | Viking Global Investors | Q19398093 | 1103804 | viking global
+Lone Pine | hedge fund | US | Stephen Mandel | Growth companies |  | Lone Pine Capital | Q22023125 | 1061165 | lone pine capital
+Greenlight | hedge fund | US | David Einhorn | Known for bets against companies |  | Greenlight Capital | Q5604302 | 1079114 | greenlight capital; einhorn
+TCI Fund | hedge fund | GB | Chris Hohn | Few large bets: engines, railways, ratings | AENA.MC ?; SAF.PA ?; GE ? | The Children's Investment Fund Management | Q1476216 | 1647251 | tci fund; chris hohn
+Cevian Capital | hedge fund | SE | Christer Gardell | Buys stakes in European industry | ERIC-B.ST ? | Cevian Capital | Q10447369 |  | cevian
+Man Group | hedge fund | GB |  | Largest listed hedge fund |  | Man Group | Q1407658 |  | man group
+ARK Invest | asset manager | US | Cathie Wood | Bets on new technology |  | Ark Invest | Q105102690 | 1697748 | ark invest; cathie wood
+BlackRock | asset manager | US | Larry Fink | Largest asset manager in the world, mostly index funds |  | BlackRock | Q219635 | 2012383 | blackrock; larry fink
+Vanguard | asset manager | US | Owned by its own funds | Index funds; among the largest owners of almost every US company |  | The Vanguard Group | Q849363 | 102909 | vanguard group; ~Vanguard
+State Street | asset manager | US |  | Index funds (SPDR) and custody |  | State Street Corporation | Q2037125 | 93751 | state street
+Fidelity | asset manager | US | Johnson family | Funds and brokerage |  | Fidelity Investments | Q1411292 | 315066 | ~Fidelity
+Capital Group | asset manager | US |  | American Funds |  | Capital Group Companies | Q505275 | 1422848 | capital group
+Amundi | asset manager | FR | Crédit Agricole | Largest European asset manager |  | Amundi | Q2844522 | 1330387 | amundi
+Baillie Gifford | asset manager | GB | Owned by its partners | Long bets on growth |  | Baillie Gifford | Q4848455 | 1088875 | baillie gifford
+Blackstone | private equity | US | Stephen Schwarzman | Largest private equity firm: property, credit, companies |  | Blackstone Inc. | Q880942 | 1393818 | blackstone; schwarzman
+KKR | private equity | US | Henry Kravis, George Roberts | Companies, infrastructure, Axel Springer until 2025 |  | KKR & Co. | Q1570773 | 1404912 | kkr
+Apollo | private equity | US | Marc Rowan | Credit and companies |  | Apollo Global Management | Q619121 | 1858681 | apollo global; ~Apollo
+Carlyle | private equity | US |  | Companies, defence |  | The Carlyle Group | Q926806 | 1527166 | carlyle
+TPG | private equity | US |  | Companies, health, climate |  | TPG Inc. | Q2164606 | 1880661 | ~TPG
+Bain Capital | private equity | US |  | Companies; owned Canada Goose since 2013 | GOOS 55 | Bain Capital | Q803873 |  | bain capital
+Advent International | private equity | US |  | Companies, health, payments |  | Advent International | Q379801 | 1034196 | advent international
+CVC Capital Partners | private equity | LU |  | Companies, sport (LaLiga, Six Nations), Breitling | Breitling ? | CVC Capital Partners | Q1024566 |  | cvc capital; ~CVC
+EQT | private equity | SE | Close to the Wallenberg family | Companies and networks | GALD.SW ? | EQT AB | Q1275733 |  | eqt partners; ~EQT
+Permira | private equity | GB |  | Golden Goose, Dr. Martens until its listing | Golden Goose ?; DOCS.L 38 | Permira | Q662030 |  | permira
+Cinven | private equity | GB |  | European companies |  | Cinven | Q1092600 |  | cinven
+Ardian | private equity | FR |  | Companies and infrastructure | Heathrow 23 | Ardian (company) | Q15214965 |  | ardian
+Brookfield | asset manager | CA | Bruce Flatt | Property, power, infrastructure | BAM 73; Westinghouse 51 | Brookfield Corporation | Q908324 | 1001085 | brookfield
+Sycamore Partners | private equity | US | Stefan Kaluzny | Retail and fashion chains; bought Walgreens in 2025 | Walgreens 100; Staples ? | Sycamore Partners | Q39045707 |  | sycamore partners
+Silver Lake | private equity | US |  | Technology, Electronic Arts with PIF | EA ? | Silver Lake (investment firm) | Q1676442 |  | silver lake partners; ~Silver Lake
+Thoma Bravo | private equity | US | Orlando Bravo | Software, cyber security | Proofpoint 100; SailPoint ? | Thoma Bravo | Q7786759 |  | thoma bravo
+General Atlantic | private equity | US |  | Growth companies |  | General Atlantic | Q5531717 | 1017645 | general atlantic
+Clayton, Dubilier & Rice | private equity | US |  | Companies and shops | Morrisons 100 | Clayton, Dubilier & Rice | Q5130145 |  | clayton dubilier; ~CD&R
+HongShan (HSG) | venture capital | CN | Neil Shen | Formerly Sequoia China; owner of Golden Goose since 2026 | Golden Goose ? | HongShan | Q123476486 |  | hongshan; ~HSG
+Sequoia Capital | venture capital | US |  | Early investor in Apple, Google, Nvidia |  | Sequoia Capital | Q1852025 | 1609098 | sequoia capital
+Andreessen Horowitz | venture capital | US | Marc Andreessen, Ben Horowitz | Software, crypto, defence |  | Andreessen Horowitz | Q4034010 |  | andreessen horowitz; a16z
+Norges Bank (oil fund) | sovereign fund | NO | State of Norway | Largest state fund: about 1.5% of all listed shares in the world |  | Government Pension Fund of Norway | Q1196231 | 1374170 | norges bank; oil fund; norway's wealth fund
+PIF | sovereign fund | SA | Saudi Arabia, Crown Prince Mohammed bin Salman | Builds a new economy: cars, games, sport, tourism | LCID 60; 2222.SR 16; EA ?; 7010.SR 62 | Public Investment Fund | Q12220298 | 1767640 | public investment fund; saudi wealth fund; ~PIF
+Qatar Investment Authority | sovereign fund | QA | State of Qatar | Large European stakes and property | VOW3.DE 10; HLAG.DE 12; GLEN.L 8; BARC.L ?; IAG.L 25; SBRY.L ? | Qatar Investment Authority | Q1571175 | 1420192 | qatar investment authority; ~QIA
+ADIA | sovereign fund | AE | Abu Dhabi | One of the largest state funds |  | Abu Dhabi Investment Authority | Q334956 |  | abu dhabi investment authority; ~ADIA
+Mubadala | sovereign fund | AE | Abu Dhabi | Chips, energy, health | GFS 81 | Mubadala Investment Company | Q55645212 | 1671627 | mubadala
+MGX | sovereign fund | AE | Sheikh Tahnoon bin Zayed | Artificial intelligence: OpenAI, xAI, data centres | OpenAI ? | MGX Fund Management Limited | Q131855666 |  | ~MGX
+Kuwait Investment Authority | sovereign fund | KW | State of Kuwait | Oldest state fund | MBG.DE 5; DTE.DE ? | Kuwait Investment Authority | Q1794766 |  | kuwait investment authority
+GIC | sovereign fund | SG | Singapore | Reserves of the state |  | GIC (sovereign wealth fund) | Q539627 |  | ~GIC
+Temasek | sovereign fund | SG | Singapore | Owns large parts of Singapore's economy | Z74.SI 50; D05.SI 28; C6L.SI 53 | Temasek Holdings | Q762479 | 1021944 | temasek
+China Investment Corporation | sovereign fund | CN | State of China | Part of the currency reserves |  | China Investment Corporation | Q1824816 | 1468702 | china investment corporation
+Khazanah | sovereign fund | MY | State of Malaysia | Banks, power, telecom | 4863.KL 20 | Khazanah Nasional | Q4382207 |  | khazanah
+Swiss National Bank | sovereign fund | CH | Switzerland | Holds US shares as part of its reserves |  | Swiss National Bank | Q597394 | 1582202 | swiss national bank
+GPIF | pension fund | JP | State of Japan | Largest pension fund in the world |  | Government Pension Investment Fund | Q11483889 |  | ~GPIF; government pension investment fund
+National Pension Service | pension fund | KR | State of South Korea | Third largest pension fund | 005930.KS 7 | National Pension Service | Q6974864 | 1608046 | national pension service
+CPP Investments | pension fund | CA | Pensions of Canada | Companies, roads, property worldwide |  | CPP Investment Board | Q5013693 | 1283718 | cpp investments; cppib
+CDPQ | pension fund | CA | Pensions of Quebec | Infrastructure and companies | ALO.PA 17 | Caisse de dépôt et placement du Québec | Q2933291 | 898286 | cdpq; caisse de dépôt
+Ontario Teachers | pension fund | CA | Teachers of Ontario | Companies and airports |  | Ontario Teachers' Pension Plan | Q3455043 | 937567 | ontario teachers
+CalPERS | pension fund | US | California | Largest public pension fund of the USA |  | CalPERS | Q2933412 | 919079 | calpers
+ABP and APG | pension fund | NL | Dutch public service | Largest pension fund of Europe |  | Stichting Pensioenfonds ABP | Q2855229 |  | ~APG; pensioenfonds abp
+KfW | sovereign fund | DE | Germany | Holds the state's stakes | DHL.DE 17; DTE.DE 14; HAG.DE 25 | KfW | Q658270 |  | kfw
+Germany (state) | sovereign fund | DE |  | Direct stakes, some from rescues | CBK.DE 12; UN0.DE 99 | Politics of Germany |  |  | 
+Bpifrance and APE | sovereign fund | FR | France | Holds the state's stakes | AIR.PA 11; ORA.PA 23; ENGI.PA 24; RNO.PA 15; AF.PA 28; HO.PA 26; SAF.PA 11; STMPA.PA 14; STLA 6 | Agence des participations de l'État | Q2826627 |  | bpifrance; agence des participations
+CDP (Italy) | sovereign fund | IT | Cassa Depositi e Prestiti | Holds the state's stakes | ENI.MI 28; PST.MI 35; ENEL.MI ?; TRN.MI 30; SRG.MI 31 | Cassa Depositi e Prestiti | Q1048204 |  | cassa depositi
+SEPI | sovereign fund | ES | Spain | Holds the state's stakes | IDR.MC 28; TEF.MC 10; AENA.MC ? | SEPI | Q1436777 |  | ~SEPI
+US government | sovereign fund | US |  | Took stakes in chips and metals since 2025 | INTC 10; MP 15; LAC 5; TMQ 10 | United States Department of Commerce |  |  | 

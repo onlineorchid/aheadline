@@ -1,0 +1,200 @@
+# Which stocks could be exposed when a story touches a theme, even if no company is named.
+# This says "worth a look" and what is typical. It is no forecast and no advice.
+#
+# words:  the theme applies if a story contains any of these (start of a word is enough).
+#         "a + b" means both must appear.
+# stocks: tickers as used on Yahoo Finance.
+# worse, better: what it could mean if the situation gets worse or better. One short sentence each.
+# up, down: what usually rises or falls if it gets worse. The page checks whether that really happens.
+# passages: straits and canals that belong to it (6 is Hormuz, 4 Bab el-Mandeb, 1 Suez, 2 Panama, 11 Taiwan).
+
+Oil supply:
+  words: [hormuz, hormus, opec, "oil price", oil supply, oil field, oilfield, oil tanker, oil export, crude, refinery, raffinerie, ölpreis, rohöl, öltanker, "oil + sanctions", "oil + strike", "oil + attack"]
+  stocks: [XOM, CVX, SHEL.L, BP.L, TTE.PA, 2222.SR, EQNR, LHA.DE, DAL]
+  worse: Could make oil, fuel and flights dearer. Producers earn more.
+  better: Could take pressure off oil and fuel prices.
+  up: [BZ=F, XOM, CVX, SHEL.L, BP.L, TTE.PA, 2222.SR, EQNR]
+  down: [LHA.DE, DAL]
+  passages: [6, 4, 1]
+
+Gas and LNG:
+  words: [lng, natural gas, gas pipeline, gas price, gaspreis, gaslieferung, erdgas, nord stream]
+  stocks: [LNG, EQNR, SHEL.L, UN0.DE, RWE.DE, BAS.DE]
+  worse: Could make gas, electricity and fertiliser dearer, above all in Europe.
+  better: Could take pressure off gas and electricity prices in Europe.
+  up: [TTF=F, LNG, EQNR, SHEL.L]
+  down: [BAS.DE]
+  passages: [6]
+
+Shipping routes:
+  words: [red sea, rotes meer, roten meer, suez, panama canal, panamakanal, "houthi + ship", "huthi + schiff", container ship, containerschiff, port strike, hafenstreik, "ras issa"]
+  stocks: [MAERSK-B.CO, HLAG.DE, ZIM, FRO]
+  worse: Could force ships onto longer routes. Freight gets dearer, goods arrive later.
+  better: Could shorten sea routes again and make freight cheaper.
+  up: [MAERSK-B.CO, HLAG.DE, ZIM, FRO, BZ=F]
+  down: []
+  passages: [4, 1, 2, 7]
+
+Chips and export controls:
+  words: [export control, exportkontroll, "chip + export", "chip + ban", "chip + tariff", "chip + bill", semiconductor, halbleiter, "taiwan + blockade", "taiwan + invasion", "taiwan + earthquake", "taiwan + erdbeben", "chinese + taiwan + military"]
+  stocks: [NVDA, AMD, TSM, ASML, AMAT, LRCX, INTC, 0981.HK]
+  worse: Could make chips scarcer and cost their makers sales.
+  better: Could reopen markets for chip makers.
+  up: []
+  down: [NVDA, AMD, TSM, ASML, AMAT, LRCX]
+  passages: [11]
+
+Defence:
+  words: [nato, rearm, aufrüstung, missile, rakete, defence budget, defense budget, defence spending, defense spending, verteidigungshaushalt, verteidigungsausgaben, rüstung, air strike, airstrike, luftangriff, military strike, military action, drone attack, drohnenangriff, fighter jet, kampfjet]
+  stocks: [LMT, RTX, NOC, GD, RHM.DE, HAG.DE, BA.L, SAAB-B.ST, HO.PA, LDO.MI]
+  worse: Could raise defence spending. Investors tend to look for safety.
+  better: Could lower tension and the demand for safe investments.
+  up: [LMT, RTX, NOC, GD, RHM.DE, HAG.DE, BA.L, SAAB-B.ST, HO.PA, LDO.MI, GC=F, ^VIX]
+  down: []
+
+Car tariffs and rivals:
+  words: ["car + tariff", "auto + tariff", "auto + zölle", "car + ban", "cars + ban", "electric cars + china", "electric car + chinese", "ev + sales", "ev maker", "ev company", elektroauto]
+  stocks: [VOW3.DE, BMW.DE, MBG.DE, 1211.HK, TSLA, GM, F, STLA, 7203.T]
+  worse: Could make cars dearer and cost exporters sales.
+  better: Could make selling cars abroad easier.
+  up: []
+  down: [VOW3.DE, BMW.DE, MBG.DE, GM, F, STLA, 7203.T]
+
+Trade conflict:
+  words: [tariff, strafzoll, strafzölle, trade war, handelskrieg, trade barrier, handelsstreit]
+  stocks: [AAPL, NKE, CAT, DE, MAERSK-B.CO, BABA]
+  worse: Could make imports dearer and slow down trade.
+  better: Could make trade cheaper and calm the markets.
+  up: [^VIX, GC=F]
+  down: [AAPL, NKE, CAT, DE, MAERSK-B.CO, BABA]
+
+Rare earths and metals:
+  words: [rare earth, seltene erden, seltenen erden, critical mineral, copper mine, kupfermine, lithium, cobalt, kobalt, "copper + strike"]
+  stocks: [MP, LYC.AX, FCX, AAL.L, GLEN.L, SQM, ALB]
+  worse: Could make magnets, batteries and cables scarcer and dearer.
+  better: Could improve the supply of metals for industry.
+  up: [MP, LYC.AX, HG=F]
+  down: []
+
+Interest rates:
+  words: [interest rate, rate cut, rate hike, leitzins, zinssenkung, zinserhöhung, federal reserve, central bank, zentralbank, ezb, ecb]
+  stocks: [JPM, BAC, GS, DBK.DE, BNP.PA, VNA.DE]
+  worse: Higher rates make loans and mortgages dearer and weigh on property.
+  better: Lower rates make loans cheaper and support property and stocks.
+  up: [^TNX, JPM, BAC, GS, DBK.DE, BNP.PA]
+  down: [VNA.DE]
+
+Cyberattacks:
+  words: [cyberattack, cyber attack, cyberangriff, ransomware, data breach, datenleck, hackerangriff, ai hack, "hackers + data"]
+  stocks: [CRWD, PANW, FTNT, CHKP]
+  worse: Could interrupt services and raise demand for protection.
+  better: Limits the damage.
+  up: [CRWD, PANW, FTNT, CHKP]
+  down: []
+
+Outbreaks and vaccines:
+  words: [outbreak, epidemic, epidemie, pandemic, pandemie, vaccine, impfstoff, ebola, bird flu, vogelgrippe, mpox]
+  stocks: [PFE, MRNA, BNTX, GSK.L, SAN.PA, MRK]
+  worse: Could burden health systems and travel, and raise demand for vaccines.
+  better: Could ease the burden on health systems and travel.
+  up: [PFE, MRNA, BNTX, GSK.L]
+  down: [LHA.DE, DAL]
+
+Air safety and disruption:
+  words: [plane crash, flugzeugabsturz, "boeing + crash", airport closed, flughafen gesperrt, airspace, luftraum, flight ban, "flights + cancelled", "flüge + gestrichen", travel headache]
+  stocks: [BA, AIR.PA, LHA.DE, RYAAY, DAL, UAL]
+  worse: Could disrupt flights and put airlines and aircraft makers under pressure.
+  better: Flights can return to normal.
+  up: []
+  down: [BA, AIR.PA, LHA.DE, RYAAY, DAL, UAL]
+
+Storm and catastrophe damage:
+  words: [hurricane, hurrikan, typhoon, taifun, wildfire, waldbrand, nor'easter, "earthquake + damage", "erdbeben + schäden", flood damage, flutkatastrophe]
+  stocks: [MUV2.DE, HNR1.DE, SREN.SW, ALL, TRV]
+  worse: Could mean high insurance losses and interrupted production.
+  better: Limits the damage for insurers.
+  up: []
+  down: [MUV2.DE, HNR1.DE, SREN.SW, ALL, TRV]
+
+Grain and fertiliser:
+  words: [grain export, getreideexport, wheat, weizen, "black sea + grain", fertiliser, fertilizer, dünger, crop failure, missernte]
+  stocks: [ADM, BG, NTR, SDF.DE, YAR.OL]
+  worse: Could make bread, feed and fertiliser dearer.
+  better: Could take pressure off food prices.
+  up: [ZW=F, ADM, BG, NTR, SDF.DE, YAR.OL]
+  down: []
+  passages: [3, 28]
+
+Nuclear and uranium:
+  words: [nuclear power, atomkraft, kernkraft, uranium, uran, nuclear reactor, nuclear plant]
+  stocks: [CCJ, CEG, OKLO, ENR.DE]
+  worse: Could slow down nuclear projects and unsettle neighbours.
+  better: Supports nuclear projects and demand for uranium.
+  up: []
+  down: [CCJ, CEG, OKLO]
+
+Data centres and AI power:
+  words: [data center, data centre, rechenzentrum, rechenzentren, "ai + electricity", "ki + strom"]
+  stocks: [NVDA, MSFT, GOOGL, VRT, ENR.DE, SU.PA]
+  worse: Could delay the build-up of computing power.
+  better: Raises demand for chips, electricity and grid technology.
+  up: []
+  down: [NVDA, VRT, ENR.DE, SU.PA]
+
+Drug prices:
+  words: [drug price, medicare, arzneimittelpreis, weight loss drug, weight-loss drug, abnehmspritze]
+  stocks: [LLY, NVO, PFE, MRK, UNH]
+  worse: Could lower the income of drug makers.
+  better: Could protect the income of drug makers.
+  up: []
+  down: [LLY, NVO, PFE, MRK]
+
+Crypto:
+  words: [bitcoin, crypto, krypto, stablecoin]
+  stocks: [COIN, MSTR]
+  worse: Moves crypto prices and companies that hold crypto.
+  better: Moves crypto prices and companies that hold crypto.
+  up: []
+  down: [BTC-USD, COIN, MSTR]
+
+China property and demand:
+  words: ["china + property", "chinese + developer + debt", "china + immobilien", "china + stimulus", "china + konjunktur"]
+  stocks: [2202.HK, MC.PA, KER.PA, BHP, FMG.AX]
+  worse: Could weaken demand for steel, ore and luxury goods.
+  better: Could strengthen demand for steel, ore and luxury goods.
+  up: []
+  down: [2202.HK, MC.PA, KER.PA, BHP, FMG.AX, HG=F, ^HSI]
+
+Power cuts:
+  words: [blackout, power outage, power cut, stromausfall, power grid, stromnetz, "electricity + attack", "energy infrastructure"]
+  stocks: [SU.PA, SIE.DE, ENR.DE]
+  worse: Could stop industry, trains and communication in the region.
+  better: Industry and communication can return to normal.
+  up: []
+  down: []
+
+Cloud and internet outages:
+  words: [aws outage, azure outage, cloudflare outage, google cloud outage, cloud outage, "aws + down", "azure + down", "cloudflare + down", "microsoft 365 + outage", "microsoft + outage", "amazon web services + outage", "störung + microsoft", "störung + aws", crowdstrike outage]
+  stocks: [AMZN, MSFT, GOOGL, NET]
+  worse: Shops, payments and apps that run on it may stop working.
+  better: Services come back.
+  up: []
+  down: [AMZN, MSFT, GOOGL, NET]
+
+Undersea cables and internet:
+  words: [undersea cable, subsea cable, submarine cable, seekabel, unterseekabel, internet outage, internetausfall, "cable + damage", "cable + baltic"]
+  stocks: [PRY.MI, NEX.PA]
+  worse: Could slow down or cut internet and power links between countries.
+  better: Links between countries are restored.
+  up: [PRY.MI, NEX.PA]
+  down: []
+  passages: [10]
+
+Fashion and textiles:
+  words: [cotton, baumwolle, textile, textilien, textilindustrie, garment, apparel, clothing maker, clothing retailer, clothing industry, bekleidung, modehandel, modehändler, modekonzern, fashion retailer, fast fashion, "factory + bangladesh", "tariff + clothing", "tariff + shoes", "zölle + mode"]
+  stocks: [ITX.MC, HM-B.ST, ZAL.DE, ADS.DE, PUM.DE, BOSS.DE, NKE, 9983.T, ABF.L, NXT.L]
+  worse: Could make clothes dearer or delay deliveries to shops.
+  better: Could make clothes cheaper or speed up deliveries.
+  up: [CT=F]
+  down: [HM-B.ST, ITX.MC, ZAL.DE, ADS.DE, PUM.DE, BOSS.DE, NKE, ABF.L]
+  passages: [4, 1]

@@ -1,0 +1,95 @@
+# Names as brands and shops write them in lists of suppliers | the listed company they belong to.
+# Only listed owners stand here. A brand without a listed owner still counts, it just has no share price.
+PVH; Calvin Klein; Tommy Hilfiger; Tommy Jeans | PVH
+H&M; H & M; H&M Group; Hennes & Mauritz; COS; ARKET; Weekday; & Other Stories; Monki | HM-B.ST
+Target Corporation; Target Corp | TGT
+Next; Reiss; FatFace; Joules; Next Retail | NXT.L
+VF Corporation; VF; The North Face; Vans; Timberland; Dickies | VFC
+Gap; Gap Inc; Old Navy; Banana Republic; Athleta | GAP
+Ralph Lauren; Ralph Lauren Corporation; Polo Ralph Lauren | RL
+Columbia Sportswear; Columbia Sportswear Company; prAna; Sorel | COLM
+Levi Strauss; Levi Strauss & Co; Levi's; Dockers | LEVI
+HUGO BOSS; Boss | BOSS.DE
+Fast Retailing; Uniqlo; GU; Theory | 9983.T
+Amazon; Amazon.com | AMZN
+The Walt Disney Company; Disney | DIS
+Nike; Converse; Jordan | NKE
+Marks & Spencer; Marks and Spencer; M&S | MKS.L
+adidas | ADS.DE
+PUMA; stichd | PUM.DE
+Kontoor Brands; Wrangler; Lee; Helly Hansen | KTB
+Inditex; Zara; Bershka; Pull & Bear; Massimo Dutti; Stradivarius | ITX.MC
+Lojas Renner; Renner; Youcom | LREN3.SA
+Marisa; Lojas Marisa | AMAR3.SA
+Hering; Cia Hering; AZZAS 2154; Azzas; Arezzo; Reserva; Farm Rio | AZZA3.SA
+Alpargatas; Havaianas | ALPA4.SA
+C&A Modas; C&A Brasil | CEAB3.SA
+Karl Lagerfeld International; Karl Lagerfeld; G-III; G-III Apparel; DKNY; Donna Karan | GIII
+Tesco; Tesco Stores; F&F | TSCO.L
+Sainsbury's; Sainsburys; Tu Clothing; Argos | SBRY.L
+Capri Holdings; Michael Kors; Jimmy Choo | CPRI
+Victoria's Secret & Co; Victoria's Secret | VSCO
+Tapestry; Coach; Kate Spade | TPR
+Under Armour | UAA
+lululemon; lululemon athletica | LULU
+Macy's; Bloomingdale's | M
+Dick's Sporting Goods; Foot Locker | DKS
+Hanesbrands; Hanesbrand; Hanes; Champion; Gildan; Gildan Activewear | GIL
+Primark; Penneys; Associated British Foods | ABF.L
+ASOS; Topshop | ASC.L
+ASICS; Onitsuka Tiger | 7936.T
+Mizuno | 8022.T
+Deckers; Deckers Brands; UGG; Hoka | DECK
+Kmart Australia; Target Australia; Wesfarmers | WES.AX
+OVS; Upim | OVS.MI
+Avery Dennison; Avery Dennison RBIS; Paxar | AVY
+Coats; Coats Group | COA.L
+Pou Chen; Pou Chen Group | 9904.TW
+Yue Yuen | 0551.HK
+Delta Galil; Delta Galil Industries | DELG.TA
+Carrefour; Tex | CA.PA
+Fendi; Louis Vuitton; Dior; Loewe; Celine; LVMH; Loro Piana | MC.PA
+Kering; Gucci; Balenciaga; Bottega Veneta; Saint Laurent | KER.PA
+Amer Sports; Arc'teryx; Salomon; Wilson | AS
+KMD Brands; Kathmandu; Rip Curl | KMD.NZ
+Fenix Outdoor; Fenix Outdoor International; Fjallraven | FOI-B.ST
+Country Road; Woolworths Holdings | WHL.JO
+TFG London Brands; TFG; The Foschini Group; White Stuff; Hobbs; Whistles; Phase Eight | TFG.JO
+Stitch Fix | SFIX
+Zalando; ABOUT YOU | ZAL.DE
+Fruit of the Loom; Russell Athletic; Garan | BRK-B
+Walmart; Wal-Mart | WMT
+Costco; Costco Wholesale | COST
+Kohl's; Kohls | KSS
+American Eagle; American Eagle Outfitters; Aerie | AEO
+Abercrombie & Fitch; Hollister | ANF
+Urban Outfitters; Anthropologie; Free People | URBN
+Burlington; Burlington Stores | BURL
+TJX; TK Maxx; TJ Maxx | TJX
+Ross Stores | ROST
+Carter's; Carters; OshKosh | CRI
+The Children's Place; Children's Place | PLCE
+Oxford Industries; Tommy Bahama | OXM
+Burberry | BRBY.L
+Moncler; Stone Island | MONC.MI
+Prada; Miu Miu; Versace | 1913.HK
+Salvatore Ferragamo; Ferragamo | SFER.MI
+Brunello Cucinelli | BC.MI
+Crocs; Heydude | CROX
+On; On Running; On Holding | ONON
+Birkenstock | BIRK
+Crystal International; Crystal International Group | 2232.HK
+Shenzhou; Shenzhou International | 2313.HK
+Regina Miracle; Regina Miracle International | 2199.HK
+Pacific Textiles | 1382.HK
+Eclat; Eclat Textile | 1476.TW
+Makalot; Makalot Industrial | 1477.TW
+Feng Tay | 9910.TW
+Toray; Toray Industries | 3402.T
+Arvind; Arvind Limited | ARVIND.NS
+Gokaldas Exports | GOKEX.NS
+Vardhman Textiles | VTL.NS
+Page Industries | PAGEIND.NS
+Lenzing | LNZ.VI
+JD Sports; JD Sports Fashion | JD.L
+Nordstrom Rack |

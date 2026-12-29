@@ -1,0 +1,126 @@
+# Well-documented events of the past: date | kind | countries | materials and products | what happened
+# Two kinds are joined by a plus: strait+war.
+# What followed is not written here. Aheadline calculates it from the prices. You can add lines of your own in data/cases.txt.
+2014-08-08 | epidemic | GN SL LR | cocoa | WHO declares the Ebola outbreak in West Africa an international emergency
+2015-08-12 | plant | CN | chemicals cars | Explosions in the port of Tianjin destroy warehouses and thousands of cars
+2015-11-05 | plant | BR | iron steel | Dam of the Samarco iron ore mine bursts in Mariana
+2016-02-06 | quake | TW | wafer chips | Earthquake in Tainan stops production at TSMC
+2016-04-14 | quake | JP | chips cars | Earthquakes in Kumamoto stop chip and car plants
+2016-06-24 | vote | GB | - | Britain votes to leave the European Union
+2016-07-15 | unrest | TR | - | Attempted coup in Turkey
+2016-11-30 | opec | SA RU | oil fuel | OPEC agrees on its first production cut in eight years
+2017-05-12 | hack | GB ES | - | WannaCry ransomware hits hospitals and companies in 150 countries
+2017-06-05 | sanction | QA SA AE | gas | Saudi Arabia, the Emirates, Bahrain and Egypt cut all ties with Qatar
+2017-06-27 | hack | UA DK | - | NotPetya spreads from Ukraine and paralyses Maersk
+2017-08-25 | storm | US | oil fuel petrochem | Hurricane Harvey hits the oil and chemical industry of Texas
+2017-09-20 | storm | US | medicine | Hurricane Maria destroys power grid and drug plants in Puerto Rico
+2018-03-01 | tariff | US CN | steel aluminium | Trump announces tariffs on steel and aluminium
+2018-04-06 | sanction | RU | aluminium | US sanctions hit Rusal, the largest aluminium maker outside China
+2018-05-08 | sanction | US IR | oil | US leaves the nuclear deal with Iran and brings back sanctions
+2018-07-06 | tariff | US CN | soy | First US tariffs on Chinese goods take effect, China answers with tariffs on soybeans
+2019-01-25 | plant | BR | iron steel | Dam of the Vale mine in Brumadinho bursts
+2019-05-12 | war | AE IR | oil | Four ships, among them oil tankers, are sabotaged off Fujairah
+2019-05-15 | export | US CN | chips phones | US puts Huawei on its export blacklist
+2019-06-13 | war+strait | OM IR | oil | Two tankers are attacked in the Gulf of Oman
+2019-07-04 | export | JP KR | chips chemicals | Japan restricts exports of chip chemicals to South Korea
+2019-07-19 | strait | IR GB | oil | Iran seizes the British tanker Stena Impero in the Strait of Hormuz
+2019-09-14 | war | SA YE | oil fuel | Drones and missiles hit the Saudi oil plant in Abqaiq
+2019-10-09 | war | TR SY | - | Turkey attacks Kurdish forces in northern Syria
+2020-01-03 | war | US IR IQ | oil | US kills the Iranian general Soleimani in Baghdad
+2020-01-23 | epidemic | CN | cars phones | China locks down Wuhan because of the new coronavirus
+2020-03-09 | opec | SA RU | oil fuel | Oil price war between Saudi Arabia and Russia after OPEC talks fail
+2020-03-11 | epidemic | IT US | - | WHO calls the spread of the coronavirus a pandemic
+2020-08-04 | plant | LB | wheat | Explosion destroys the port of Beirut
+2020-09-27 | war | AZ AM | - | War breaks out between Azerbaijan and Armenia over Nagorno-Karabakh
+2020-12-13 | hack | US | - | SolarWinds: hackers sat in US ministries and companies for months
+2021-01-13 | export | US CN | cotton clothes | US bans imports of cotton from Xinjiang
+2021-02-16 | weather | US | chips petrochem gas | Extreme cold cuts power in Texas and stops chip and chemical plants
+2021-03-19 | plant | JP | chips cars | Fire in the Renesas chip plant in Naka
+2021-03-23 | strait | EG | oil clothes | The container ship Ever Given blocks the Suez Canal
+2021-03-24 | boycott | CN | cotton clothes | China boycotts H&M and other fashion brands because of Xinjiang cotton
+2021-05-07 | hack | US | fuel oil | Ransomware shuts down Colonial Pipeline, the largest US fuel pipeline
+2021-05-25 | port | CN | phones clothes | The port of Yantian stops most work because of Covid cases
+2021-05-31 | hack | US AU | food | Ransomware stops the meat plants of JBS
+2021-08-11 | port | CN | clothes | A terminal in Ningbo, the third largest container port, closes because of one Covid case
+2021-08-29 | storm | US | oil fuel | Hurricane Ida shuts down oil production in the Gulf of Mexico
+2021-09-26 | power | CN | aluminium magnesium steel | Power cuts stop factories in large parts of China
+2021-10-04 | outage | US | - | Facebook, WhatsApp and Instagram are down for six hours
+2021-11-26 | epidemic | ZA | oil | The Omicron variant is found in South Africa
+2021-12-10 | hack | US | - | Log4Shell: a flaw in a small program endangers servers all over the world
+2022-01-05 | unrest | KZ | uranium | Unrest in Kazakhstan, Russian troops arrive
+2022-02-24 | war | RU UA | gas oil wheat | Russia invades Ukraine
+2022-02-26 | sanction | RU | oil gas | Russian banks are cut off from Swift
+2022-03-08 | sanction | US RU | oil | US bans imports of Russian oil and gas
+2022-03-28 | epidemic | CN | clothes phones | Shanghai goes into lockdown
+2022-04-22 | export | ID | palm | Indonesia bans exports of palm oil
+2022-05-14 | export | IN | wheat | India bans exports of wheat
+2022-06-14 | gas | RU DE | gas power | Gazprom cuts deliveries through Nord Stream to 40 percent
+2022-06-21 | export | US CN | cotton clothes solar | US law against goods from forced labour in Xinjiang takes effect
+2022-07-09 | unrest | LK | clothes | Protesters storm the palace, the president of Sri Lanka flees
+2022-08-02 | war | TW CN US | chips | Pelosi visits Taiwan, China answers with large military drills
+2022-08-25 | weather | PK | cotton clothes | Floods cover a third of Pakistan and destroy much of the cotton harvest
+2022-09-02 | gas | RU DE | gas power | Gazprom stops Nord Stream for an unlimited time
+2022-09-23 | vote | GB | - | Tax plans of the British government send the pound and government bonds down
+2022-09-26 | sabotage | DK SE DE | gas | Explosions tear the Nord Stream pipelines open
+2022-10-05 | opec | SA RU | oil | OPEC+ cuts production by two million barrels a day
+2022-10-07 | export | US CN | chips euv | US restricts exports of advanced chips and chip machines to China
+2022-10-08 | war | RU UA | - | Explosion damages the bridge between Russia and Crimea
+2023-02-06 | quake | TR SY | steel clothes oil | Earthquakes in Turkey and Syria kill more than 50,000 people
+2023-03-10 | bank | US | - | Silicon Valley Bank fails
+2023-03-19 | bank | CH | - | UBS takes over Credit Suisse
+2023-04-02 | opec | SA | oil | OPEC+ surprises with another production cut
+2023-05-01 | bank | US | - | First Republic Bank fails and goes to JPMorgan
+2023-06-06 | war | UA RU | wheat | The Kakhovka dam in Ukraine is destroyed
+2023-06-24 | unrest | RU | oil | The Wagner group marches on Moscow
+2023-07-03 | export | CN | gallium germanium chips | China restricts exports of gallium and germanium
+2023-07-17 | sanction+strait | RU UA | wheat | Russia ends the grain deal for the Black Sea
+2023-07-20 | export | IN | food | India bans exports of white rice
+2023-07-26 | unrest | NE | uranium | Military coup in Niger
+2023-10-07 | war | IL | oil gas | Hamas attacks Israel, war in Gaza
+2023-10-08 | sabotage | FI EE | gas cables | Balticconnector, the gas pipeline between Finland and Estonia, is damaged together with a data cable
+2023-10-20 | export | CN | graphite cathode memory | China restricts exports of graphite
+2023-10-30 | strait | PA | gas wheat | Panama Canal cuts passages sharply because of drought
+2023-11-10 | hack | AU | - | DP World closes Australian ports after a cyberattack
+2023-11-19 | strait+war | YE | - | Houthis seize the cargo ship Galaxy Leader in the Red Sea
+2023-12-15 | strait | YE EG | oil clothes | Maersk and Hapag-Lloyd stop sailing through the Red Sea after Houthi attacks
+2024-01-01 | quake | JP | chips | Earthquake on the Noto peninsula in Japan
+2024-01-12 | war | YE US GB | oil | US and Britain strike the Houthis in Yemen
+2024-02-21 | hack | US | medicine | Cyberattack on Change Healthcare stops payments at US pharmacies
+2024-02-24 | sabotage+war | YE | cables | Several data cables in the Red Sea are cut
+2024-03-26 | port | US | coal cars | A container ship brings down the bridge in Baltimore, the port is closed
+2024-04-03 | quake | TW | chips wafer | Earthquake of 7.4 off Hualien, chip plants are evacuated
+2024-04-13 | war | IR IL | oil | Iran attacks Israel with drones and missiles for the first time
+2024-05-23 | war | CN TW | chips | China holds military drills around Taiwan after the inauguration of its president
+2024-07-19 | outage | US | - | A faulty CrowdStrike update stops millions of Windows computers
+2024-07-20 | unrest | BD | clothes | Curfew and internet blackout in Bangladesh, clothing factories close
+2024-08-05 | market | JP US | - | Stock markets slump as bets on a cheap yen unwind
+2024-08-05 | unrest+plant | BD | clothes yarn | The prime minister of Bangladesh flees, clothing factories stand still
+2024-09-27 | storm | US | silicon wafer | Hurricane Helene floods Spruce Pine, the source of pure quartz for chips
+2024-10-01 | port | US | clothes cars | Dockworkers strike at the US East and Gulf coasts
+2024-10-01 | war | IR IL | oil | Iran fires about 180 ballistic missiles at Israel
+2024-10-14 | war | CN TW | chips | China surrounds Taiwan with ships and planes for a day
+2024-11-18 | sabotage | FI DE SE LT | cables | Two data cables in the Baltic Sea are cut within a day
+2024-12-03 | export | CN US | gallium germanium antimony | China bans exports of gallium, germanium and antimony to the US
+2024-12-03 | unrest | KR | chips | The president of South Korea declares martial law for some hours
+2024-12-08 | unrest | SY | - | Rebels take Damascus, Assad flees
+2024-12-25 | sabotage | FI EE | power cables | The power cable Estlink 2 is damaged, Finland seizes the tanker Eagle S
+2025-01-27 | market | US CN | chips datacentres | The Chinese AI model DeepSeek sends Nvidia and chip stocks down
+2025-02-01 | tariff | US CN CA MX | cars | Trump orders tariffs on Canada, Mexico and China
+2025-02-04 | export | CN | tungsten | China restricts exports of tungsten and other metals
+2025-03-21 | power+outage | GB | - | Fire in a substation closes Heathrow for a day
+2025-04-02 | tariff | US CN VN BD | clothes | Trump announces tariffs on nearly all countries
+2025-04-04 | export | CN | rare magnets | China restricts exports of seven rare earths and magnets
+2025-04-22 | hack | GB | clothes food | Marks & Spencer reports a cyberattack, online orders stop for weeks
+2025-04-28 | power | ES PT | power | Blackout in all of Spain and Portugal
+2025-05-07 | war | IN PK | cotton | India strikes targets in Pakistan
+2025-06-13 | war | IL IR | oil | Israel attacks nuclear sites and commanders in Iran
+2025-06-22 | war | US IR | oil gas | US bombs three nuclear sites in Iran
+2025-08-29 | tariff | US | clothes | US ends the duty-free entry of small parcels from all countries
+2025-09-02 | hack | GB | cars | Cyberattack stops the plants of Jaguar Land Rover
+2025-09-08 | plant | ID | copper | Mud floods the Grasberg copper mine in Indonesia
+2025-10-09 | export | CN | rare magnets | China widens its export controls on rare earths
+2025-10-20 | outage | US | - | An outage at Amazon Web Services takes thousands of services down
+2025-10-22 | sanction | US RU | oil fuel | US sanctions the Russian oil companies Rosneft and Lukoil
+2025-11-18 | outage | US | - | An outage at Cloudflare makes large parts of the web unreachable
+2026-01-03 | war | US VE | oil | US captures the president of Venezuela, Maduro, in Caracas
+2026-02-28 | strait+war | US IL IR | oil gas helium fertiliser | US and Israel attack Iran, which closes the Strait of Hormuz
