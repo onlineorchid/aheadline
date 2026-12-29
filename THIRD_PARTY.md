@@ -10,11 +10,11 @@ A star marks terms that were read again on 2026-12-29.
 
 | Source | From | Licence or terms | Use | Note |
 | --- | --- | --- | --- | --- |
-| `agenda` | [Forex Factory; The Space Devs](https://www.forexfactory.com) | no licence stated for the calendar; Launch Library 2 has a free tier | Ask first | For a sale: a licensed economic calendar. |
-| `air_emergencies` | [adsb.fi](https://github.com/adsbfi/opendata) | personal, non-commercial * | Private use only | For a sale: a contract with adsb.fi or a paid plan of another network. |
+| `agenda` | [Forex Factory; The Space Devs](https://www.forexfactory.com) | no licence stated for the calendar; Launch Library 2 has a free tier | Ask first | For commercial use: a licensed economic calendar. |
+| `air_emergencies` | [adsb.fi](https://github.com/adsbfi/opendata) | personal, non-commercial * | Private use only | For commercial use: a contract with adsb.fi or a paid plan of another network. |
 | `airports_us` | [FAA](https://nasstatus.faa.gov) | work of the US government | Open |  |
 | `airspace` | [adsb.fi](https://github.com/adsbfi/opendata) | personal, non-commercial * | Private use only | As above. |
-| `app_ranks` | [Apple, Marketing Tools](https://rss.marketingtools.apple.com) | public feed for showing charts; names and pictures belong to their owners * | With conditions | Only names and places in the list are kept. For a sale: read Apple's terms for the feed again. |
+| `app_ranks` | [Apple, Marketing Tools](https://rss.marketingtools.apple.com) | public feed for showing charts; names and pictures belong to their owners * | With conditions | Only names and places in the list are kept. For commercial use: read Apple's terms for the feed again. |
 | `bluesky` | [Bluesky](https://bsky.social/about/support/tos) | developer terms; posts belong to their authors | With conditions | Only words and counts are kept, not posts. |
 | `bluesky_trends` | [Bluesky](https://bsky.social/about/support/tos) | developer terms | With conditions |  |
 | `cloud_status` | the companies themselves | public status pages | With conditions | Facts, with a link to the page. Do not show their logos. |
@@ -25,46 +25,48 @@ A star marks terms that were read again on 2026-12-29.
 | `filings` | [SEC EDGAR](https://www.sec.gov/os/webmaster-faq) | work of the US government | Open | The SEC wants a contact in every request. |
 | `fleet` | [USNI News](https://news.usni.org) | copyright of the US Naval Institute | Ask first | Only the sea area of a ship is taken over, with a link. |
 | `flights` | [adsb.fi; adsb.lol](https://github.com/adsbfi/opendata) | personal, non-commercial; routes ODbL * | Private use only | As above. |
-| `fred` | [Federal Reserve Bank of St. Louis](https://fred.stlouisfed.org/legal/) | terms of FRED; some series belong to others | With conditions | For a sale: check each series. |
+| `fred` | [Federal Reserve Bank of St. Louis](https://fred.stlouisfed.org/legal/) | terms of FRED; some series belong to others | With conditions | For commercial use: check each series. |
 | `fuel_prices` | [European Commission, through DataHub](https://datahub.io) | CC BY 4.0 | Open |  |
-| `gas_storage` | [GIE AGSI](https://agsi.gie.eu) | free key, name the source | With conditions | For a sale: ask GIE. |
+| `gas_storage` | [GIE AGSI](https://agsi.gie.eu) | free key, name the source | With conditions | For commercial use: ask GIE. |
 | `gdacs` | [GDACS, United Nations and European Commission](https://www.gdacs.org) | free, name the source | Open |  |
 | `gdelt` | [The GDELT Project](https://www.gdeltproject.org/about.html#termsofuse) | any use, also commercial, with a citation and link * | Open | The articles it points to belong to their publishers. |
-| `google_trends` | [Google Trends](https://policies.google.com/terms) | terms of Google; no licence for the feed | Ask first | For a sale: the official Trends API or a data provider. |
+| `google_trends` | [Google Trends](https://policies.google.com/terms) | terms of Google; no licence for the feed | Ask first | For commercial use: the official Trends API or a data provider. |
 | `home_energy` | [Eurostat](https://ec.europa.eu/eurostat/about-us/policies/copyright) | CC BY 4.0 | Open |  |
-| `internet_outages` | [IODA, Georgia Tech](https://ioda.inetintel.cc.gatech.edu) | copyright of Georgia Tech Research Corporation, no licence stated * | Ask first | Public dashboard for research. For a sale: ask. |
+| `internet_outages` | [IODA, Georgia Tech](https://ioda.inetintel.cc.gatech.edu) | copyright of Georgia Tech Research Corporation, no licence stated * | Ask first | Public dashboard for research. For commercial use: ask. |
 | `heat_spots` | [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/active_fire/) | free and open; name NASA as the source * | Open | Hours late, and not made for decisions on the spot. |
 | `investors` | [Wikidata; SEC EDGAR](https://www.wikidata.org/wiki/Wikidata:Licensing) | CC0; work of the US government | Open |  |
 | `json_api` | your own source | whatever its owner says | With conditions |  |
-| `listings` | [rreichel3/US-Stock-Symbols, from Nasdaq](https://github.com/rreichel3/US-Stock-Symbols) | no licence stated | Ask first | Only names and symbols. For a sale: the files of the exchanges or a provider. |
+| `listings` | [rreichel3/US-Stock-Symbols, from Nasdaq](https://github.com/rreichel3/US-Stock-Symbols) | no licence stated | Ask first | Only names and symbols. For commercial use: the files of the exchanges or a provider. |
 | `mastodon_links` | the servers you chose | rules of each server | With conditions | Only links and counts. |
 | `military_flights` | [adsb.fi](https://github.com/adsbfi/opendata) | personal, non-commercial * | Private use only | As above. |
 | `motorways` | [Autobahn GmbH](https://www.autobahn.de) | public interface, no licence stated | With conditions |  |
 | `ownership` | [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) | CC0 | Open |  |
-| `own_regions` | [Open-Meteo; air quality from Copernicus](https://open-meteo.com/en/terms) | data CC BY 4.0, but the free interface is not for commercial use * | Private use only | For a sale: their paid plan, nothing else changes. |
-| `polymarket` | [Polymarket](https://polymarket.com/tos) | terms of Polymarket | Ask first | Betting is not allowed everywhere; for a sale better leave it out. |
+| `own_regions` | [Open-Meteo; air quality from Copernicus](https://open-meteo.com/en/terms) | data CC BY 4.0, but the free interface is not for commercial use * | Private use only | For commercial use: their paid plan, nothing else changes. |
+| `polymarket` | [Polymarket](https://polymarket.com/tos) | terms of Polymarket | Ask first | Betting is not allowed everywhere; for commercial use better leave it out. |
 | `port_countries` | [IMF PortWatch; UN Global Platform](https://www.imf.org/en/About/copyright-and-terms) | special terms for IMF data: name the source, keep it accurate * | With conditions | Whoever passes the data on must pass on these terms. |
 | `ports` | [IMF PortWatch; UN Global Platform](https://www.imf.org/en/About/copyright-and-terms) | special terms for IMF data: name the source, keep it accurate * | With conditions | As above. |
-| `power_prices` | [Energy-Charts, Fraunhofer ISE](https://api.energy-charts.info) | CC BY 4.0 for some countries, for others only private and internal use | Private use only | Each answer names its licence. For a sale: only the open countries, or a contract with the exchange. |
+| `power_prices` | [Energy-Charts, Fraunhofer ISE](https://api.energy-charts.info) | CC BY 4.0 for some countries, for others only private and internal use | Private use only | Each answer names its licence. For commercial use: only the open countries, or a contract with the exchange. |
 | `rail` | [SBB; iRail](https://data.sbb.ch) | open data terms of each railway | With conditions |  |
-| `ransomware` | [Ransomware.live](https://www.ransomware.live/t&c) | commercial use only with written approval; the free interface is for personal use * | Private use only | For a sale: ask, or leave it out. |
+| `ransomware` | [Ransomware.live](https://www.ransomware.live/t&c) | commercial use only with written approval; the free interface is for personal use * | Private use only | For commercial use: ask, or leave it out. |
 | `reservoirs` | [MITECO, Spain; NVE, Norway](https://www.miteco.gob.es) | open government data, name the source | Open |  |
 | `rivers` | [PEGELONLINE, WSV](https://www.pegelonline.wsv.de) | open data, Germany (zero 2.0) | Open |  |
-| `rivers_world` | [Open-Meteo; GloFAS, Copernicus](https://open-meteo.com/en/terms) | data CC BY 4.0, but the free interface is not for commercial use * | Private use only | For a sale: their paid plan, nothing else changes. |
-| `rss` | the outlets you see | copyright of each publisher | With conditions | Headline, link and name of the outlet are shown, the text stays with the publisher. For a sale: see the note on press rights. |
+| `rivers_world` | [Open-Meteo; GloFAS, Copernicus](https://open-meteo.com/en/terms) | data CC BY 4.0, but the free interface is not for commercial use * | Private use only | For commercial use: their paid plan, nothing else changes. |
+| `rss` | the outlets you see | copyright of each publisher | With conditions | Headline, link and name of the outlet are shown, the text stays with the publisher. For commercial use: ask the publishers, in the EU they have rights of their own in such previews. |
 | `sea_passages` | [IMF PortWatch; UN Global Platform](https://www.imf.org/en/About/copyright-and-terms) | special terms for IMF data: name the source, keep it accurate * | With conditions | As above. |
 | `ships` | [Fintraffic, digitraffic.fi](https://www.digitraffic.fi/en/terms-of-service/) | CC BY 4.0 | Open |  |
 | `shop_demand` | [Eurostat](https://ec.europa.eu/eurostat/help/copyright-notice) | free reuse if the source is named (CC BY 4.0) | Open |  |
 | `space_weather` | [NOAA SWPC](https://www.swpc.noaa.gov) | work of the US government | Open |  |
-| `stock_prices` | [Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/terms/product-atos/apiforydn/index.html) | personal use; no income from it without written permission * | Private use only | For a sale: a licensed provider of prices. This is the largest single cost. |
+| `stock_prices` | [Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/terms/product-atos/apiforydn/index.html) | personal use; no income from it without written permission * | Private use only | For commercial use: a licensed provider of prices. |
 | `telecom` | [IODA, Georgia Tech](https://ioda.inetintel.cc.gatech.edu) | copyright of Georgia Tech Research Corporation, no licence stated * | Ask first | As above. |
 | `trains` | [OpenOV; SNCF; Renfe; Fintraffic; kasznia.net; livetransport.eu](https://transport.data.gouv.fr) | CC0, ODbL and CC BY 4.0 | Open |  |
 | `travel_advice` | [German Foreign Office](https://www.auswaertiges-amt.de/de/open-data-schnittstelle/736118) | open data, name the source | Open |  |
-| `weather` | [Open-Meteo](https://open-meteo.com/en/terms) | data CC BY 4.0, but the free interface is not for commercial use * | Private use only | For a sale: their paid plan, nothing else changes. |
+| `weather` | [Open-Meteo](https://open-meteo.com/en/terms) | data CC BY 4.0, but the free interface is not for commercial use * | Private use only | For commercial use: their paid plan, nothing else changes. |
 | `wiki_views` | [Wikimedia](https://dumps.wikimedia.org/legal.html) | CC0 | Open |  |
 | `wikipedia` | [Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) | CC BY-SA 4.0 for texts; only titles and counts are used | Open |  |
 
 ## In the package
+
+The licence texts that have to go along with these parts are in [THIRD_PARTY_LICENCES.txt](THIRD_PARTY_LICENCES.txt).
 
 | What | From | Licence |
 | --- | --- | --- |

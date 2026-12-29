@@ -13,6 +13,7 @@
 ## Install with git
 
 ```bash
+sudo apt install -y git
 git clone https://github.com/onlineorchid/aheadline.git ~/aheadline
 cd ~/aheadline && bash setup.sh
 ```
@@ -26,27 +27,9 @@ Run it as a normal user, not with sudo. The script
 
 `bash setup.sh --check` only looks whether the computer is ready. `--yes` asks nothing.
 
-### While the repository is private
-
-The Pi gets a key of its own that can only read this one repository:
-
-```bash
-ssh-keygen -t ed25519 -f ~/.ssh/aheadline -N "" -C "aheadline on $(hostname)"
-cat ~/.ssh/aheadline.pub
-```
-
-On GitHub open the repository, **Settings, Deploy keys, Add deploy key**, paste the line that was printed, and leave "Allow write access" off. Then:
-
-```bash
-git clone -c core.sshCommand="ssh -i ~/.ssh/aheadline -o IdentitiesOnly=yes" git@github.com:onlineorchid/aheadline.git ~/aheadline
-cd ~/aheadline && bash setup.sh
-```
-
-Git remembers the key for this folder, so `git pull` works from now on. To take the access away, delete the deploy key on GitHub.
-
 ## Install without git
 
-Take `aheadline-<version>.zip` from the releases on GitHub, copy it to the Pi, then:
+Take `aheadline-<version>.zip` from the [releases](https://github.com/onlineorchid/aheadline/releases) and copy it to the Pi. "Download ZIP" under the green button on GitHub is something else: its folder has another name, and the list of fingerprints is missing. Then:
 
 ```bash
 cd ~ && unzip -o aheadline*.zip && cd aheadline && bash setup.sh
@@ -65,12 +48,11 @@ The old version goes on until the new parts are loaded. Then it stops for less t
 
 ### Change from the zip to git
 
-Your installation stays where it is; only the program files are replaced by those of the repository. For a private repository add the deploy key first, as shown above.
+Your installation stays where it is; only the program files are replaced by those of the repository.
 
 ```bash
 cd ~/aheadline && git init -q -b main
-git config core.sshCommand "ssh -i ~/.ssh/aheadline -o IdentitiesOnly=yes"        # only for a private repository
-git remote add origin git@github.com:onlineorchid/aheadline.git
+git remote add origin https://github.com/onlineorchid/aheadline.git
 git fetch -q origin && git reset -q --hard origin/main && git branch -q -u origin/main
 bash setup.sh
 ```

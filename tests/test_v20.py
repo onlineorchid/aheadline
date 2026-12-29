@@ -90,3 +90,12 @@ def test_data_of_before_is_found(tmp_path, monkeypatch):
     (tmp_path / "data").mkdir()
     (tmp_path / "data" / "radar.db").touch()
     assert config.parse("sources: {}")["database"] == "data/radar.db"
+
+
+def test_the_documentation_is_written_for_strangers():
+    """The repository is public: nobody needs a key to read it, and every part of others comes with its licence."""
+    for f in DOCS:
+        text = f.read_text(encoding="utf-8")
+        assert "git@github.com" not in text and "epository is private" not in text and "or a sale" not in text, f.name
+    texts = (ROOT / "THIRD_PARTY_LICENCES.txt").read_text(encoding="utf-8")
+    assert all(name in texts for name in ("python-holidays", "pytickersymbols", "world-atlas")) and texts.count("Permission ") >= 3

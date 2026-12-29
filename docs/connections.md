@@ -43,7 +43,7 @@ Everything goes over TCP 443 with checked certificates, the tunnel over UDP. Bes
 | huggingface.co | model for the meaning of headlines | when you install it | nothing |
 | github.com | wireproxy | when you install it | nothing |
 | pypi.org, files.pythonhosted.org | Python packages | during `setup.sh` | nothing |
-| github.com | the program itself | during `git pull` | your read-only key, if the repository is private |
+| github.com | the program itself | during `git pull` | nothing but the request |
 
 There are no usage statistics, no search for updates and no content from other sites in your browser.
 

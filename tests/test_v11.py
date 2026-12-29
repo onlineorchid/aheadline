@@ -24,7 +24,7 @@ def test_no_personal_details_in_the_package():
     """Mail addresses only at example domains, private network addresses only the usual examples. Everything personal belongs into the settings."""
     found = []
     for f in ROOT.rglob("*"):
-        if not f.is_file() or f.suffix in (".woff2", ".png", ".lock", ".pyc", ".gz") or f.name == "files.sha256" or {"data", ".venv", ".git", ".pytest_cache", "__pycache__"} & set(f.relative_to(ROOT).parts[:-1]) - ({"data"} if "aheadline" in f.relative_to(ROOT).parts[:1] else set()) or f.name.startswith("config.yaml"):
+        if not f.is_file() or f.suffix in (".woff2", ".png", ".lock", ".pyc", ".gz") or f.name in ("files.sha256", "THIRD_PARTY_LICENCES.txt") or {"data", ".venv", ".git", ".pytest_cache", "__pycache__"} & set(f.relative_to(ROOT).parts[:-1]) - ({"data"} if "aheadline" in f.relative_to(ROOT).parts[:1] else set()) or f.name.startswith("config.yaml"):
             continue
         text = f.read_text(encoding="utf-8", errors="ignore")
         for m in re.finditer(r"[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)", text):

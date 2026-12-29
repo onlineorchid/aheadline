@@ -7,7 +7,7 @@ All notable changes. Up to version 1.3 the program was called newsradar.
 **New name: Aheadline.** With its own mark, licence and documentation, ready for GitHub.
 
 - `setup.sh` takes over an existing newsradar with all data, settings, password and sessions, and replaces its service.
-- Installs and updates from a git clone, also from a private repository, and still from a zip.
+- Installs and updates from a git clone, and still from a zip.
 - Licence: PolyForm Noncommercial 1.0.0. The page shows owner, licence and contact under Settings, Sources and licences.
 - Documentation in `docs/` with diagrams of the architecture, all connections and the way of a headline. Reference tables are made from the code, and a test keeps them current.
 - Tests, checks and releases run on GitHub.

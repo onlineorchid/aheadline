@@ -3,7 +3,7 @@
 ## Start
 
 ```bash
-git clone git@github.com:onlineorchid/aheadline.git && cd aheadline
+git clone https://github.com/onlineorchid/aheadline.git && cd aheadline
 python3 -m venv .venv
 .venv/bin/pip install --require-hashes -r requirements.lock
 .venv/bin/pip install -r requirements-dev.txt

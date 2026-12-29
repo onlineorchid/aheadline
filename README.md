@@ -30,16 +30,17 @@ More in [Architecture](docs/architecture.md) and [Connections](docs/connections.
 
 ## Install
 
-You need a Raspberry Pi 4 or another computer with a 64-bit Debian, Ubuntu or Raspberry Pi OS, Python 3.11 or newer, and 700 MB of free space, better 4 GB.
+You need a Raspberry Pi 4, or another computer with 64-bit Raspberry Pi OS, Debian or Ubuntu, Python 3.11 or newer, and 700 MB of free space, better 4 GB.
 
 ```bash
+sudo apt install -y git
 git clone https://github.com/onlineorchid/aheadline.git ~/aheadline
 cd ~/aheadline && bash setup.sh
 ```
 
 The script checks the computer, asks for a contact and a password, loads the packages, starts the service and prints the address, for example `http://raspberrypi.local:8080`. The first stories appear within a few minutes.
 
-While the repository is private, the Pi needs a key to read it. That, the way without git, and moving over from **newsradar** (the name up to version 1.3) are in [Installation](docs/installation.md).
+The way without git, access from outside and removing it again are in [Installation](docs/installation.md).
 
 **Update:** `cd ~/aheadline && git pull && bash setup.sh`. Settings and data stay.
 
@@ -47,7 +48,7 @@ While the repository is private, the Pi needs a key to read it. That, the way wi
 
 | Page | What is in it |
 |---|---|
-| [Installation](docs/installation.md) | Install, update, move from newsradar, remove |
+| [Installation](docs/installation.md) | Install, update, remove |
 | [User guide](docs/user-guide.md) | What each page shows and how to read it |
 | [How it decides](docs/how-it-decides.md) | Certainty, impact, rising, forecasts, labels and known limits |
 | [Configuration](docs/configuration.md) | All settings, own feeds and sources |
