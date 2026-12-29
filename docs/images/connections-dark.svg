@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1010" width="1280" height="1010" role="img" aria-labelledby="t d" font-family="'Libre Franklin','Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Which connections there are</title><desc id="d">Every connection of the program with protocol, port and direction: incoming only from your network, outgoing always over encrypted connections, a few only during installation or if switched on, and the ones inside the Pi.</desc>
+<rect width="1280" height="1010" fill="#0b161b"/>
+<rect x="24" y="24" width="330" height="470" rx="14" fill="#12222a"/>
+<text x="42" y="54" font-size="17" font-weight="700" text-anchor="start" fill="#f2f6f7">Coming in</text>
+<text x="42" y="75" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">only from your network or VPN</text>
+<rect x="42" y="94" width="294" height="110" rx="8" fill="#12304d" stroke="#6aaefc" stroke-width="2"/>
+<text x="56" y="119" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Your browser</text>
+<text x="56" y="140" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 8080, HTTP, or</text>
+<text x="56" y="159" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 8443, HTTPS, after you switch</text>
+<text x="56" y="178" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">encryption on; 8080 then leads there</text>
+<rect x="42" y="224" width="294" height="90" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="56" y="249" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Invited guests</text>
+<text x="56" y="270" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">same ports, only the pages with news</text>
+<text x="56" y="289" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">and data, for 7 to 90 days</text>
+<rect x="42" y="334" width="294" height="90" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5"/>
+<text x="56" y="359" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">SSH</text>
+<text x="56" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">not part of Aheadline. For you,</text>
+<text x="56" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">to install and update</text>
+<text x="42" y="456" font-size="14" font-weight="600" text-anchor="start" fill="#f2f6f7">Nothing listens to the internet.</text>
+<text x="42" y="475" font-size="14" font-weight="600" text-anchor="start" fill="#f2f6f7">Do not open a port in the router.</text>
+<rect x="480" y="24" width="320" height="470" rx="14" fill="#12222a"/>
+<text x="498" y="54" font-size="17" font-weight="700" text-anchor="start" fill="#f2f6f7">Aheadline on the Pi</text>
+<text x="498" y="75" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">user pi, folder ~/aheadline</text>
+<rect x="498" y="94" width="284" height="84" rx="8" fill="#12304d" stroke="#6aaefc" stroke-width="2"/>
+<text x="512" y="119" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Main program</text>
+<text x="512" y="140" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">the only part that listens, and</text>
+<text x="512" y="159" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">the one that talks to the sites</text>
+<rect x="498" y="222" width="134" height="78" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5"/>
+<text x="512" y="247" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Hands</text>
+<text x="512" y="268" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">stdin, stdout</text>
+<rect x="648" y="222" width="134" height="78" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5"/>
+<text x="662" y="247" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Desk</text>
+<text x="662" y="268" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">Unix socket</text>
+<path d="M498 341v74c0 17 134 17 134 0v-74c0-17-134-17-134 0Z" fill="#0f1c22" stroke="#5fd0aa" stroke-width="2"/><path d="M498 341c0 17 134 17 134 0" fill="none" stroke="#5fd0aa" stroke-width="2"/>
+<text x="512" y="375" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">SQLite</text>
+<text x="512" y="396" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">one file</text>
+<rect x="648" y="334" width="134" height="90" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="662" y="359" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">wireproxy</text>
+<text x="662" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">127.0.0.1, free</text>
+<text x="662" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">port, password</text>
+<path d="M565 178 L565 222" fill="none" stroke="#f2f6f7" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M565 223l-5.5 -11.0l11 0Z" fill="#f2f6f7"/>
+<path d="M565 177l5.5 11.0l-11 0Z" fill="#f2f6f7"/>
+<path d="M715 178 L715 222" fill="none" stroke="#f2f6f7" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M715 223l-5.5 -11.0l11 0Z" fill="#f2f6f7"/>
+<path d="M715 177l5.5 11.0l-11 0Z" fill="#f2f6f7"/>
+<path d="M640 178 L640 316 L590 316 L590 332" fill="none" stroke="#5fd0aa" stroke-width="2" stroke-linejoin="round"/>
+<path d="M590 333l-5.5 -11.0l11 0Z" fill="#5fd0aa"/>
+<text x="498" y="462" font-size="14" font-weight="600" text-anchor="start" fill="#f2f6f7">No other port is open on the Pi.</text>
+<path d="M336 136 L498 136" fill="none" stroke="#6aaefc" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M499 136l-11.0 -5.5l0 11Z" fill="#6aaefc"/>
+<path d="M336 269 L416 269 L416 156 L498 156" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M499 156l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<rect x="926" y="24" width="330" height="962" rx="14" fill="#12222a"/>
+<text x="944" y="54" font-size="17" font-weight="700" text-anchor="start" fill="#f2f6f7">Going out</text>
+<text x="944" y="75" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">certificates are always checked</text>
+<rect x="944" y="94" width="294" height="96" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5"/>
+<text x="958" y="119" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Sources of data</text>
+<text x="958" y="140" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 443, HTTPS; three live streams:</text>
+<text x="958" y="159" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">WSS (Bluesky, EMSC), SSE (Wikipedia)</text>
+<rect x="944" y="214" width="294" height="96" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="958" y="239" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Your WireGuard server</text>
+<text x="958" y="260" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">UDP, port of your server. The sources</text>
+<text x="958" y="279" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">go through it, nothing else</text>
+<rect x="944" y="334" width="294" height="115" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="958" y="359" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Language model</text>
+<text x="958" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 443 to the provider you choose, or</text>
+<text x="958" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">Ollama in your network. Headlines,</text>
+<text x="958" y="418" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">signals and your questions</text>
+<rect x="944" y="473" width="294" height="96" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="958" y="498" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Price list of models</text>
+<text x="958" y="519" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 443 to openrouter.ai, only to</text>
+<text x="958" y="538" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">estimate the cost</text>
+<rect x="944" y="593" width="294" height="96" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="958" y="618" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Phone</text>
+<text x="958" y="639" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 443 to ntfy.sh or your own ntfy.</text>
+<text x="958" y="658" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">One headline and one sentence</text>
+<rect x="944" y="713" width="294" height="115" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="958" y="738" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Loading a model once</text>
+<text x="958" y="759" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 443 to GitHub and the Argos index</text>
+<text x="958" y="778" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">(languages), Hugging Face (meaning),</text>
+<text x="958" y="797" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">GitHub (wireproxy)</text>
+<rect x="944" y="852" width="294" height="96" rx="8" fill="#0f1c22" stroke="#4d646f" stroke-width="1.5"/>
+<text x="958" y="877" font-size="15" font-weight="700" text-anchor="start" fill="#f2f6f7">Installing and updating</text>
+<text x="958" y="898" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">TCP 443 to pypi.org, github.com and</text>
+<text x="958" y="917" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">Debian. By setup.sh, not by the service</text>
+<path d="M782 136 L860 136 L860 142.0 L944 142.0" fill="none" stroke="#6aaefc" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M945 142.0l-11.0 -5.5l0 11Z" fill="#6aaefc"/>
+<path d="M782 379 L838 379 L838 262.0 L944 262.0" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M945 262.0l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<path d="M882 391.5 L944 391.5" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M945 391.5l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<path d="M882 521.0 L944 521.0" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M945 521.0l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<path d="M882 641.0 L944 641.0" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M945 641.0l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<path d="M882 136V770.5" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M882 770.5 L944 770.5" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M945 770.5l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<rect x="24" y="524" width="776" height="462" rx="14" fill="#12222a"/>
+<text x="42" y="554" font-size="17" font-weight="700" text-anchor="start" fill="#f2f6f7">What crosses which line</text>
+<text x="42" y="578" font-size="14.5" font-weight="700" text-anchor="start" fill="#f2f6f7">In</text>
+<text x="178" y="578" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">the password when you sign in, then a random session number in a cookie that</text>
+<text x="178" y="597" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">scripts cannot read; what you change in the settings</text>
+<text x="42" y="639" font-size="14.5" font-weight="700" text-anchor="start" fill="#f2f6f7">Out to sources</text>
+<text x="178" y="639" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">the name Aheadline with its version, the contact you set, the page asked for;</text>
+<text x="178" y="658" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">for stocks, flights and places also which: tickers, call signs, middle of a region</text>
+<text x="42" y="700" font-size="14.5" font-weight="700" text-anchor="start" fill="#f2f6f7">Out to a model</text>
+<text x="178" y="700" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">headlines, readings, your question; about your places only regions and numbers</text>
+<text x="42" y="742" font-size="14.5" font-weight="700" text-anchor="start" fill="#f2f6f7">Never out</text>
+<text x="178" y="742" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">password, sessions, other keys, watchlist, the list of your places</text>
+<text x="42" y="784" font-size="14.5" font-weight="700" text-anchor="start" fill="#f2f6f7">Not there at all</text>
+<text x="178" y="784" font-size="14" font-weight="400" text-anchor="start" fill="#a9bbc3">usage statistics, advertising, content from other sites in your browser</text>
+<text x="42" y="852" font-size="14" font-weight="400" text-anchor="start" fill="#f2f6f7">The sources are asked with pauses in between. A site that answers 429 or 503 gets a longer rest,</text>
+<text x="42" y="871" font-size="14" font-weight="400" text-anchor="start" fill="#f2f6f7">401 and 403 count as a no. No site can redirect Aheadline into your home network, and answers</text>
+<text x="42" y="890" font-size="14" font-weight="400" text-anchor="start" fill="#f2f6f7">have a size limit.</text>
+<path d="M42 954 L76 954" fill="none" stroke="#6aaefc" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M77 954l-11.0 -5.5l0 11Z" fill="#6aaefc"/>
+<text x="86" y="959" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">main way of the data</text>
+<path d="M257 954 L291 954" fill="none" stroke="#f2f6f7" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M292 954l-11.0 -5.5l0 11Z" fill="#f2f6f7"/>
+<text x="301" y="959" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">always there</text>
+<path d="M397 954 L431 954" fill="none" stroke="#a9bbc3" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M432 954l-11.0 -5.5l0 11Z" fill="#a9bbc3"/>
+<text x="441" y="959" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">only if you switch it on</text>
+<path d="M617 954 L651 954" fill="none" stroke="#5fd0aa" stroke-width="2" stroke-linejoin="round"/>
+<path d="M652 954l-11.0 -5.5l0 11Z" fill="#5fd0aa"/>
+<text x="661" y="959" font-size="13.5" font-weight="400" text-anchor="start" fill="#a9bbc3">database</text>
+</svg>

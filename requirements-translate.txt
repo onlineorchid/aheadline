@@ -1,0 +1,5 @@
+# Optional: translates headlines on your own computer. Without these packages everything else works the same.
+ctranslate2>=4.5
+sentencepiece>=0.2
+sacremoses>=0.1.1
+subword-nmt>=0.3.8

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 840" width="1280" height="840" role="img" aria-labelledby="t d" font-family="'Libre Franklin','Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">How Aheadline is built</title><desc id="d">Free sources on the internet are read politely by the main program on the Raspberry Pi. A helper process reads what they send, the main program decides and saves, a second process calculates the pages, and the browser gets them finished.</desc>
+<rect width="1280" height="840" fill="#ffffff"/>
+<rect x="24" y="24" width="300" height="742" rx="14" fill="#eef3f5"/>
+<text x="42" y="54" font-size="17" font-weight="700" text-anchor="start" fill="#0b161b">Free sources</text>
+<text x="42" y="75" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">53 types, 73 set up, no paid key</text>
+<rect x="42" y="94" width="264" height="110" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="56" y="119" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">News and official notices</text>
+<text x="56" y="140" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">145 feeds in 19 groups, GDELT,</text>
+<text x="56" y="159" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">warnings, filings, authorities;</text>
+<text x="56" y="178" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">every 5 to 20 minutes</text>
+<rect x="42" y="225" width="264" height="110" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="56" y="250" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">What people search and share</text>
+<text x="56" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">Google Trends, Bluesky, Mastodon,</text>
+<text x="56" y="290" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">Wikipedia, betting odds, app lists;</text>
+<text x="56" y="309" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">live to every 4 hours</text>
+<rect x="42" y="356" width="264" height="110" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="56" y="381" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">What is measured</text>
+<text x="56" y="402" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">straits, ports, planes, trains, rivers,</text>
+<text x="56" y="421" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">weather, quakes, outages, networks;</text>
+<text x="56" y="440" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">live to twice a day</text>
+<rect x="42" y="487" width="264" height="110" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="56" y="512" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Prices and owners</text>
+<text x="56" y="533" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">stocks, energy, currencies,</text>
+<text x="56" y="552" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">SEC, Wikidata, Eurostat;</text>
+<text x="56" y="571" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">every 30 minutes to once a quarter</text>
+<rect x="42" y="618" width="264" height="110" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="56" y="643" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Around your own places</text>
+<text x="56" y="664" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">rain, heat, smog, satellites,</text>
+<text x="56" y="683" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">holidays, travel warnings;</text>
+<text x="56" y="702" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">every 3 to 6 hours</text>
+<rect x="400" y="24" width="560" height="742" rx="14" fill="#eef3f5"/>
+<text x="418" y="54" font-size="17" font-weight="700" text-anchor="start" fill="#0b161b">Your Raspberry Pi</text>
+<text x="418" y="75" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">one systemd service: no admin rights, sees only its own folder</text>
+<rect x="420" y="94" width="520" height="78" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="434" y="119" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Manners</text>
+<text x="434" y="140" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">one name, few requests, long pauses, a no is a no  (net.py)</text>
+<rect x="420" y="222" width="520" height="190" rx="8" fill="#e3effc" stroke="#1668c7" stroke-width="2"/>
+<text x="434" y="247" font-size="17" font-weight="700" text-anchor="start" fill="#0b161b">Main program</text>
+<rect x="434" y="266" width="114" height="88" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="448" y="291" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Collect</text>
+<text x="448" y="312" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">asks, listens,</text>
+<text x="448" y="331" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">keeps count</text>
+<rect x="558" y="266" width="114" height="88" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="572" y="291" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Decide</text>
+<text x="572" y="312" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">story, place,</text>
+<text x="572" y="331" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">certainty</text>
+<path d="M548 310 L558 310" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M559 310l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="682" y="266" width="114" height="88" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="696" y="291" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Save</text>
+<text x="696" y="312" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">every 5 s,</text>
+<text x="696" y="331" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">one writer</text>
+<path d="M672 310 L682 310" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M683 310l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="806" y="266" width="114" height="88" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="820" y="291" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Answer</text>
+<text x="820" y="312" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">finished pages</text>
+<text x="820" y="331" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">from the shelf</text>
+<path d="M796 310 L806 310" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M807 310l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<text x="434" y="388" font-size="14" font-weight="400" text-anchor="start" fill="#0b161b">Fixed rules decide. A language model may only word and suggest.</text>
+<rect x="420" y="470" width="160" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="434" y="495" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Hands</text>
+<text x="434" y="516" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">reads feeds, tables</text>
+<text x="434" y="535" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">and filings, on a</text>
+<text x="434" y="554" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">core of its own</text>
+<rect x="780" y="470" width="160" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="794" y="495" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Desk</text>
+<text x="794" y="516" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">calculates pages,</text>
+<text x="794" y="535" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">on a core of its own,</text>
+<text x="794" y="554" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">knows no key</text>
+<path d="M606 487v92c0 17 148 17 148 0v-92c0-17-148-17-148 0Z" fill="#ffffff" stroke="#13765a" stroke-width="2"/><path d="M606 487c0 17 148 17 148 0" fill="none" stroke="#13765a" stroke-width="2"/>
+<text x="620" y="521" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">SQLite</text>
+<text x="620" y="542" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">34 tables, one file,</text>
+<text x="620" y="561" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">copy every week</text>
+<rect x="420" y="640" width="250" height="104" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="434" y="665" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Translation and meaning</text>
+<text x="434" y="686" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">small models on the Pi itself,</text>
+<text x="434" y="705" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">start only when needed</text>
+<rect x="690" y="640" width="250" height="104" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="704" y="665" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">WireGuard client</text>
+<text x="704" y="686" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">sends only the sources through</text>
+<text x="704" y="705" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">your own server (wireproxy)</text>
+<rect x="1036" y="24" width="220" height="742" rx="14" fill="#eef3f5"/>
+<text x="1054" y="54" font-size="17" font-weight="700" text-anchor="start" fill="#0b161b">You</text>
+<text x="1054" y="75" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">at home or over VPN</text>
+<rect x="1054" y="222" width="184" height="190" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="1068" y="247" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Browser</text>
+<text x="1068" y="268" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">signs in with a</text>
+<text x="1068" y="287" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">password, gets</text>
+<text x="1068" y="306" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">finished pages,</text>
+<text x="1068" y="325" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">runs only our own</text>
+<text x="1068" y="344" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">scripts</text>
+<rect x="1054" y="470" width="184" height="92" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1068" y="495" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Phone</text>
+<text x="1068" y="516" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">one message for one</text>
+<text x="1068" y="535" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">development (ntfy)</text>
+<rect x="1054" y="640" width="184" height="104" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1068" y="665" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Language model</text>
+<text x="1068" y="686" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">Claude, OpenAI, …</text>
+<text x="1068" y="705" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">or Ollama at home</text>
+<path d="M306 133 L420 133" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M421 133l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<text x="363" y="122" font-size="13" font-weight="600" text-anchor="middle" fill="#1668c7">HTTPS 443</text>
+<path d="M306 280H346V133" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M306 411H346V133" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M306 542H346V133" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M306 673H346V133" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M680 172 L680 222" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M680 223l-5.5 -11.0l11 0Z" fill="#1668c7"/>
+<path d="M940 310 L1054 310" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M1055 310l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<text x="1006" y="281" font-size="13" font-weight="600" text-anchor="middle" fill="#1668c7">HTTPS 8443</text>
+<text x="1006" y="299" font-size="13" font-weight="600" text-anchor="middle" fill="#1668c7">HTTP 8080</text>
+<path d="M500 412 L500 470" fill="none" stroke="#0b161b" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M500 471l-5.5 -11.0l11 0Z" fill="#0b161b"/>
+<path d="M500 411l5.5 11.0l-11 0Z" fill="#0b161b"/>
+<text x="510" y="446" font-size="13" font-weight="600" text-anchor="start" fill="#4c6069">pipes</text>
+<path d="M860 412 L860 470" fill="none" stroke="#0b161b" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M860 471l-5.5 -11.0l11 0Z" fill="#0b161b"/>
+<path d="M860 411l5.5 11.0l-11 0Z" fill="#0b161b"/>
+<text x="870" y="446" font-size="13" font-weight="600" text-anchor="start" fill="#4c6069">Unix socket</text>
+<path d="M680 412 L680 476" fill="none" stroke="#13765a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M680 477l-5.5 -11.0l11 0Z" fill="#13765a"/>
+<text x="690" y="446" font-size="13" font-weight="600" text-anchor="start" fill="#13765a">writes</text>
+<path d="M754 540 L780 540" fill="none" stroke="#13765a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M781 540l-11.0 -5.5l0 11Z" fill="#13765a"/>
+<text x="767" y="608" font-size="13" font-weight="600" text-anchor="middle" fill="#13765a">read only</text>
+<path d="M545 640 L545 612 L412 612 L412 380 L420 380" fill="none" stroke="#4c6069" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M421 380l-11.0 -5.5l0 11Z" fill="#4c6069"/>
+<path d="M940 370 L978 370 L978 516 L1054 516" fill="none" stroke="#4c6069" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M1055 516l-11.0 -5.5l0 11Z" fill="#4c6069"/>
+<path d="M978 516 L978 692 L1054 692" fill="none" stroke="#4c6069" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M1055 692l-11.0 -5.5l0 11Z" fill="#4c6069"/>
+<path d="M940 692 L951 692 L951 133 L940 133" fill="none" stroke="#4c6069" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M939 133l11.0 5.5l0 -11Z" fill="#4c6069"/>
+<path d="M42 812 L76 812" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M77 812l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<text x="86" y="817" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">main way of the data</text>
+<path d="M257 812 L291 812" fill="none" stroke="#0b161b" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M292 812l-11.0 -5.5l0 11Z" fill="#0b161b"/>
+<text x="301" y="817" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">always there</text>
+<path d="M397 812 L431 812" fill="none" stroke="#4c6069" stroke-width="1.7" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M432 812l-11.0 -5.5l0 11Z" fill="#4c6069"/>
+<text x="441" y="817" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">only if you switch it on</text>
+<path d="M617 812 L651 812" fill="none" stroke="#13765a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M652 812l-11.0 -5.5l0 11Z" fill="#13765a"/>
+<text x="661" y="817" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">database</text>
+</svg>

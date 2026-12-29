@@ -1,0 +1,54 @@
+[Unit]
+Description=Aheadline: news collector and dashboard
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=8
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/aheadline
+ExecStart=/home/pi/aheadline/.venv/bin/python -m aheadline run
+Restart=always
+RestartSec=10
+# The program says every 30 seconds that it is alive. If it hangs, it is started again.
+NotifyAccess=main
+WatchdogSec=300
+TimeoutStopSec=60
+UMask=0077
+# If memory runs out, the system ends this program first and not your remote access.
+OOMScoreAdjust=300
+# Optional, one NAME=value per line, for example keys used as ${NAME} in config.yaml:
+EnvironmentFile=-/home/pi/aheadline/.env
+
+# --- locked in: begin
+# Aheadline reads text from hundreds of strangers. Should one of them ever find a hole, there is nothing here to take or to change:
+# no sudo, no other files of yours, no devices, no system settings. It sees its own folder and the internet.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=tmpfs
+BindPaths=/home/pi/aheadline
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectProc=invisible
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RemoveIPC=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+# --- locked in: end
+
+[Install]
+WantedBy=multi-user.target

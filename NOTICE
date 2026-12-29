@@ -1,0 +1,22 @@
+Aheadline
+Required Notice: Copyright 2026 Nico Reinhold (https://github.com/onlineorchid/aheadline)
+
+Author and contact: Nico Reinhold, aheadline@nr-network.com, https://de.linkedin.com/in/nico-reinhold
+
+Aheadline is licensed under the PolyForm Noncommercial License 1.0.0, see LICENSE.
+In short, and without replacing the licence text: you may use, change and share it for personal and other
+noncommercial purposes, and you keep this notice with it. Commercial use needs a separate agreement with the author.
+
+Some files in this repository belong to others and keep their own terms. They are not covered by the licence above:
+
+  aheadline/static/lanes.json       sea lanes, newzealandpaul/Shipping-Lanes, CC BY-SA 4.0
+  aheadline/data/places.json        place names from GeoNames, CC BY 4.0
+  aheadline/data/supply.json        figures from USGS, USDA (public domain), Our World in Data, FAO (CC BY 4.0) and others
+  aheadline/data/companies.json     based on pytickersymbols, MIT
+  aheadline/data/closures.json      public holidays from python-holidays, MIT
+  aheadline/static/franklin*.woff2  Libre Franklin, SIL Open Font License 1.1, see franklin-OFL.txt
+  aheadline/static/world.json, roads.json, rails.json   Natural Earth, public domain
+  aheadline/data/airports.json      OurAirports, public domain
+
+The data that Aheadline reads while it runs belongs to its publishers. Several sources allow private use only.
+The complete list with links is in THIRD_PARTY.md.

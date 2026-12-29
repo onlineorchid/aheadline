@@ -1,0 +1,547 @@
+# Your settings live in config.yaml, which setup.sh creates from this file.
+# You can change everything in the browser under Settings, or edit config.yaml by hand.
+# Secrets never go in here. Write ${MY_KEY} and set it as an environment variable.
+version: 12
+
+contact: ""                     # an email or web address that the sites you read may use if the program misbehaves; Wikipedia and the SEC ask for one
+database: data/aheadline.db
+
+web:
+  enabled: true
+  port: 8080
+  # shared: true                  # others look at this page too: sources that are only for private use are paused
+  # public: aheadline.example.org     # only for a server on the internet, see docs/guests.md: a proxy with a certificate stands in front
+  # imprint: https://example.org/imprint
+  # privacy: https://example.org/privacy
+
+# How much each region counts when stories are ranked. 0 hides it from the ranking.
+regions:
+  north_america: 1.0
+  europe: 1.0
+  china: 1.0
+  middle_east: 0.8
+  asia_pacific: 0.7
+  latin_america: 0.6
+  africa: 0.5
+
+# An official record that contains one of these words alerts at once.
+watchlist: []
+
+stocks:
+  follow: []       # tickers to keep on top, e.g. [NVDA, SAP.DE]
+  extra: {}        # companies the built-in list lacks, e.g. {ABC.DE: [Company name, Other spelling]}
+
+# Views change the order of stories, never what is collected. Edit them under Settings, Views.
+views:
+  Investing:
+    topics: {economy: 1.6, politics: 1.0, conflict: 1.0, cyber: 0.9, tech: 1.1, disaster: 0.8, health: 0.7, crime: 0.2, culture: 0.1, other: 0.3}
+    words: [interest rate, inflation, earnings, takeover, merger, ipo, bond, tariff, central bank, recession, zinsen, börse, übernahme]
+    themes: [Oil supply, Gas and LNG, Interest rates, Trade conflict, Chips and export controls, Rare earths and metals]
+    blocks: [signs, odd, effects, stocks, talk, links]
+  Cyber & Tech:
+    topics: {cyber: 2.0, tech: 1.5, economy: 0.8, politics: 0.6, conflict: 0.5, disaster: 0.4, health: 0.4, crime: 0.4, culture: 0.1, other: 0.4}
+    words: [hacker, ransomware, malware, data breach, datenleck, vulnerability, zero-day, outage, cyberattack, cyberangriff, ai, artificial intelligence, ki, chip, semiconductor, open source, software, data center, data centre, rechenzentrum, robot, quantum, spacex, satellite, startup]
+    stocks: [NVDA, MSFT, GOOGL, AAPL, AMZN, META, NET, CRWD, PANW, FTNT, TSM, ASML, SAP.DE, SPCX]
+    themes: [Cyberattacks, Cloud and internet outages, Undersea cables and internet, Chips and export controls, Data centres and AI power]
+    blocks: [cyber, signs, effects, talk, links, stocks]
+  Fashion retail:
+    topics: {economy: 1.3, politics: 0.8, conflict: 0.7, disaster: 0.8, cyber: 1.0, tech: 0.7, health: 0.4, crime: 0.3, culture: 0.4, other: 0.6}
+    words: [fashion, apparel, clothing, garment, textile, cotton, retail, sneaker, footwear, e-commerce, shein, consumer, mode, bekleidung, textil, einzelhandel, onlinehandel, handel, schuh]
+    stocks: [ITX.MC, HM-B.ST, ZAL.DE, ADS.DE, PUM.DE, BOSS.DE, NKE, 9983.T, ABF.L, NXT.L, AMZN, PDD]
+    places: [BD, VN, KH, PK, LK, TR, IN, CN, MA, TN, ID]
+    themes: [Fashion and textiles, Shipping routes, Trade conflict]
+    blocks: [odd, signs, effects, talk, links, world, stocks]
+
+# Languages that are translated into English on this computer. Switch them on under Settings, Translation.
+translate:
+  languages: []
+
+# Understands what headlines mean in 100 languages, with a small model on this computer (135 MB). Switch it on under Settings, Translation.
+meaning:
+  enabled: false
+
+# How long stories are kept, in days. 0 means forever.
+archive_days: 0
+
+# Sources can go through your own WireGuard server. Set it up in the browser under Settings, Connection.
+# The keys never go in here; they are kept in data/wireguard.json.
+wireguard:
+  enabled: false
+  when_down: pause                # pause, or direct: use the home connection while the tunnel is down
+  direct: []                      # sources or sites that always use the home connection
+
+# A language model is optional. Set it up in the browser under Settings, Language model.
+# API keys never go in here; they are kept in data/keys.json.
+llm:
+  enabled: false
+  provider: anthropic             # anthropic, openai, xai, google, mistral, openrouter, ollama, custom
+  model: ""
+  daily_tokens: 600000
+
+# kind tells the program how to use a source:
+#   social, attention      many small events: look for bursts
+#   records, odds, trends  each item is a signal in itself
+#   news                   what is being reported
+#   data                   numbers and positions for the Energy page and the map
+# on_map: false keeps a source out of the stories and the map.
+
+sources:
+
+  # --- worldwide ---
+  gdelt:                          # articles from thousands of outlets, every 15 minutes
+    type: gdelt
+    kind: news
+    retention_hours: 48
+
+  gdelt_other_languages:          # the same in 65 other languages; only those with translation are used, and it is a lot
+    type: gdelt
+    enabled: false
+    kind: news
+    retention_hours: 48
+    url: https://data.gdeltproject.org/gdeltv2/lastupdate-translation.txt
+
+  news_us:
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      NPR: {url: "https://feeds.npr.org/1001/rss.xml", country: US}
+      CBS News: {url: "https://www.cbsnews.com/latest/rss/main", country: US}
+      New York Times: {url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", country: US}
+      ABC News: {url: "https://abcnews.go.com/abcnews/topstories", country: US}
+      Fox News: {url: "https://moxie.foxnews.com/google-publisher/latest.xml", country: US}
+      Politico: {url: "https://rss.politico.com/politics-news.xml", country: US}
+      Axios: {url: "https://api.axios.com/feed/", country: US}
+      The Hill: {url: "https://thehill.com/feed/", country: US}
+
+  news_europe:
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      BBC: https://feeds.bbci.co.uk/news/world/rss.xml
+      Guardian: https://www.theguardian.com/world/rss
+      DW: https://rss.dw.com/rdf/rss-en-all
+      France 24: https://www.france24.com/en/rss
+      Euronews: https://www.euronews.com/rss
+      Politico Europe: https://www.politico.eu/feed/
+      Kyiv Independent: {url: "https://kyivindependent.com/news-archive/rss/", country: UA}
+      Tagesschau: {url: "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml", country: DE}
+      Spiegel: {url: "https://www.spiegel.de/schlagzeilen/index.rss", country: DE}
+      Zeit: {url: "https://newsfeed.zeit.de/index", country: DE}
+      n-tv: {url: "https://www.n-tv.de/rss", country: DE}
+      Heise: https://www.heise.de/rss/heise-atom.xml
+      Meduza: {url: "https://meduza.io/rss/en/all", country: RU}
+      Moscow Times: {url: "https://www.themoscowtimes.com/rss/news", country: RU}
+      Notes from Poland: {url: "https://notesfrompoland.com/feed/", country: PL}
+
+  news_china:                     # CGTN is state media; SCMP and HKFP are based in Hong Kong
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      South China Morning Post: {url: "https://www.scmp.com/rss/91/feed", country: HK}
+      SCMP China: {url: "https://www.scmp.com/rss/4/feed", country: CN}
+      CGTN World: https://www.cgtn.com/subscribe/rss/section/world.xml
+      CGTN China: {url: "https://www.cgtn.com/subscribe/rss/section/china.xml", country: CN}
+      Hong Kong Free Press: {url: "https://hongkongfp.com/feed/", country: HK}
+
+  news_asia:
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      Japan Times: {url: "https://www.japantimes.co.jp/feed/", country: JP}
+      Yonhap: {url: "https://en.yna.co.kr/RSS/news.xml", country: KR}
+      Times of India: {url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", country: IN}
+      Channel NewsAsia: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"
+      Taipei Times: {url: "https://www.taipeitimes.com/xml/index.rss", country: TW}
+      ABC Australia: {url: "https://www.abc.net.au/news/feed/51120/rss.xml", country: AU}
+      Nikkei Asia: https://asia.nikkei.com/rss/feed/nar
+      The Diplomat: https://thediplomat.com/feed/
+      Straits Times: https://www.straitstimes.com/news/world/rss.xml
+      Dawn: {url: "https://www.dawn.com/feeds/home", country: PK}
+
+  news_middle_east:
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      Al Jazeera: https://www.aljazeera.com/xml/rss/all.xml
+      Times of Israel: {url: "https://www.timesofisrael.com/feed/", country: IL}
+      Middle East Eye: https://www.middleeasteye.net/rss
+
+  news_latin_america:
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      MercoPress: https://en.mercopress.com/rss/
+      Buenos Aires Times: {url: "https://www.batimes.com.ar/feed", country: AR}
+      Mexico News Daily: {url: "https://mexiconewsdaily.com/feed/", country: MX}
+      Rio Times: {url: "https://www.riotimesonline.com/feed/", country: BR}
+
+  news_africa:
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      AllAfrica: https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf
+      Africanews: https://www.africanews.com/feed/rss
+      Premium Times: {url: "https://www.premiumtimesng.com/feed", country: NG}
+      Daily Maverick: {url: "https://www.dailymaverick.co.za/dmrss/", country: ZA}
+
+  news_markets:                   # companies and markets
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      WSJ Markets: https://feeds.content.dowjones.io/public/rss/RSSMarketsMain
+      CNBC: https://www.cnbc.com/id/100003114/device/rss/rss.html
+      NYT Business: https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+      Investing.com: https://www.investing.com/rss/news_25.rss
+
+  news_energy:
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      OilPrice: https://oilprice.com/rss/main
+      EIA Today in Energy: {url: "https://www.eia.gov/rss/todayinenergy.xml", country: US}
+      World Nuclear News: https://www.world-nuclear-news.org/rss
+
+  news_transport:                 # ships, ports, airlines; often names the ship or flight
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      gCaptain: https://gcaptain.com/feed/
+      Maritime Executive: https://maritime-executive.com/articles.rss
+      Splash247: https://splash247.com/feed/
+      The Loadstar: https://theloadstar.com/feed/
+      Simple Flying: https://simpleflying.com/feed/
+
+  news_security:                  # armies and defence
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      Defense News: "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"
+      Breaking Defense: https://breakingdefense.com/feed/
+
+  news_cyber:                     # hacking, data leaks, security holes; topic: used when a headline alone does not tell
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      BleepingComputer: {url: "https://www.bleepingcomputer.com/feed/", topic: cyber}
+      The Record: {url: "https://therecord.media/feed/", topic: cyber}
+      The Hacker News: {url: "https://feeds.feedburner.com/TheHackersNews", topic: cyber}
+      SecurityWeek: {url: "https://www.securityweek.com/feed/", topic: cyber}
+      Krebs on Security: {url: "https://krebsonsecurity.com/feed/", topic: cyber}
+      Dark Reading: {url: "https://www.darkreading.com/rss.xml", topic: cyber}
+      Help Net Security: {url: "https://www.helpnetsecurity.com/feed/", topic: cyber}
+      CyberScoop: {url: "https://cyberscoop.com/feed/", topic: cyber}
+      SANS Internet Storm Center: {url: "https://isc.sans.edu/rssfeed.xml", topic: cyber}
+      NCSC UK: {url: "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", topic: cyber}
+
+  news_institutions:              # first-hand announcements, often before the press has them
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      Federal Reserve: {url: "https://www.federalreserve.gov/feeds/press_all.xml", country: US}
+      European Central Bank: https://www.ecb.europa.eu/rss/press.html
+      UN News: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+      WHO: https://www.who.int/rss-feeds/news-english.xml
+      IAEA: https://www.iaea.org/feeds/topnews
+
+  news_fashion:                   # clothes, textiles, retail
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      FashionUnited: https://fashionunited.com/rss-news
+      FashionUnited Germany: {url: "https://fashionunited.de/rss-news", country: DE, lang: de}
+      TextilWirtschaft: {url: "https://www.textilwirtschaft.de/info/rss-feeds", country: DE, lang: de}
+      Just Style: https://www.just-style.com/feed/
+      Fibre2Fashion: https://feeds.feedburner.com/fibre2fashion/textile-news
+      Textile Excellence: {url: "https://news.textileexcellence.com/rss/latest-posts", country: IN}
+      Retail Dive: {url: "https://www.retaildive.com/feeds/news/", country: US}
+      WWD: https://wwd.com/feed/
+
+  news_more_countries:            # English papers from regions that the large outlets cover thinly
+    type: rss
+    kind: news
+    interval: 1200
+    feeds:
+      CBC News: {url: "https://www.cbc.ca/webfeed/rss/rss-topstories", country: CA}
+      Yle News: {url: "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS", country: FI}
+      ERR News: {url: "https://news.err.ee/rss", country: EE}
+      OC Media: {url: "https://oc-media.org/feed/", country: GE}
+      Astana Times: {url: "https://astanatimes.com/feed/", country: KZ}
+      Times of Central Asia: https://timesca.com/feed/
+      Vanguard: {url: "https://www.vanguardngr.com/feed/", country: NG}
+      MyJoyOnline: {url: "https://www.myjoyonline.com/feed/", country: GH}
+      Capital FM: {url: "https://www.capitalfm.co.ke/news/feed/", country: KE}
+      Addis Standard: {url: "https://addisstandard.com/feed/", country: ET}
+      Sudan Tribune: {url: "https://sudantribune.com/feed/", country: SD}
+      Egypt Independent: {url: "https://www.egyptindependent.com/feed/", country: EG}
+      Morocco World News: {url: "https://www.moroccoworldnews.com/feed/", country: MA}
+      Mail & Guardian: {url: "https://mg.co.za/feed/", country: ZA}
+      The Africa Report: https://www.theafricareport.com/feed/
+      Colombia Reports: {url: "https://colombiareports.com/feed/", country: CO}
+      Tico Times: {url: "https://ticotimes.net/feed", country: CR}
+      Havana Times: {url: "https://havanatimes.org/feed/", country: CU}
+      Haitian Times: {url: "https://haitiantimes.com/feed/", country: HT}
+      Caracas Chronicles: {url: "https://www.caracaschronicles.com/feed/", country: VE}
+      The National: {url: "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml", country: AE}
+      Arab News: {url: "https://www.arabnews.com/rss.xml", country: SA}
+      Hurriyet Daily News: {url: "https://www.hurriyetdailynews.com/rss/news", country: TR}
+      Tehran Times: {url: "https://www.tehrantimes.com/rss", country: IR}
+      Thaiger: {url: "https://thethaiger.com/feed", country: TH}
+      VnExpress International: {url: "https://e.vnexpress.net/rss/news.rss", country: VN}
+      Antara English: {url: "https://en.antaranews.com/rss/news.xml", country: ID}
+      Rappler: {url: "https://www.rappler.com/feed/", country: PH}
+      Malay Mail: {url: "https://www.malaymail.com/feed/rss/malaysia", country: MY}
+      Irrawaddy: {url: "https://www.irrawaddy.com/feed", country: MM}
+      Khmer Times: {url: "https://www.khmertimeskh.com/feed/", country: KH}
+      Business Standard BD: {url: "https://www.tbsnews.net/top-news/rss.xml", country: BD}
+      EconomyNext: {url: "https://economynext.com/feed/", country: LK}
+      Kathmandu Post: {url: "https://kathmandupost.com/rss", country: NP}
+      RNZ Pacific: {url: "https://www.rnz.co.nz/rss/pacific.xml", country: NZ}
+
+  news_local:                     # in the original language; each waits until its translation is installed
+    type: rss
+    kind: news
+    interval: 900
+    weight: 2                     # some are state media, and translation adds mistakes, so they count a little less
+    feeds:
+      China News Service: {url: "https://www.chinanews.com.cn/rss/scroll-news.xml", country: CN, lang: zh}
+      IT Home: {url: "https://www.ithome.com/rss/", country: CN, lang: zh}
+      36Kr: {url: "https://36kr.com/feed", country: CN, lang: zh}
+      BBC Chinese: {url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml", lang: zh}
+      Infobae: {url: "https://www.infobae.com/arc/outboundfeeds/rss/", country: AR, lang: es}
+      El País: {url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada", country: ES, lang: es}
+      BBC Arabic: {url: "https://feeds.bbci.co.uk/arabic/rss.xml", lang: ar}
+      Asharq Al-Awsat: {url: "https://aawsat.com/feed", country: SA, lang: ar}
+      Kommersant: {url: "https://www.kommersant.ru/RSS/news.xml", country: RU, lang: ru}
+      Ukrainska Pravda: {url: "https://www.pravda.com.ua/rss/", country: UA, lang: uk}
+      TRT Haber: {url: "https://www.trthaber.com/sondakika_articles.rss", country: TR, lang: tr}
+      Dünya: {url: "https://www.dunya.com/rss", country: TR, lang: tr}
+      Prothom Alo: {url: "https://www.prothomalo.com/feed/", country: BD, lang: bn}
+      VnExpress: {url: "https://vnexpress.net/rss/tin-moi-nhat.rss", country: VN, lang: vi}
+      Antara: {url: "https://www.antaranews.com/rss/terkini.xml", country: ID, lang: id}
+      NHK: {url: "https://www3.nhk.or.jp/rss/news/cat0.xml", country: JP, lang: ja}
+      Yonhap Korean: {url: "https://www.yna.co.kr/rss/news.xml", country: KR, lang: ko}
+      Le Monde: {url: "https://www.lemonde.fr/rss/une.xml", country: FR, lang: fr}
+      ANSA: {url: "https://www.ansa.it/sito/ansait_rss.xml", country: IT, lang: it}
+      Il Sole 24 Ore Moda: {url: "https://www.ilsole24ore.com/rss/moda.xml", country: IT, lang: it}
+      Folha: {url: "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml", country: BR, lang: pt}
+
+  # --- measured signals ---
+  stock_prices:                   # stocks in the news, oil, gas, gold, indices; unofficial, for personal use
+    type: stock_prices
+
+  sea_passages:                   # ships a day through Suez, Hormuz, Panama and others, about a week late
+    type: sea_passages
+
+  internet_outages:               # countries that lose their connection
+    type: internet_outages
+
+  telecom:                        # outages in the networks of 120 operators, such as AT&T, Vodafone, Movistar; measured by IODA, Georgia Tech
+    type: telecom
+
+  cloud_status:                   # outages of cloud, security, work, payment and AI services, from their status pages
+    type: cloud_status
+
+  ransomware:                     # whom ransomware gangs claim to have hacked; from Ransomware.live, free for private use
+    type: ransomware
+
+  space_weather:                  # solar storms
+    type: space_weather
+
+  # --- how the world runs, against its usual value (page Vital signs) ---
+  ports:                          # ships and goods in 74 ports, about a week late
+    type: ports
+
+  airspace:                       # planes in the air in 31 areas, and how many have GPS trouble; adsb.fi, for private use
+    type: airspace
+
+  military_flights:               # tankers, radar, reconnaissance and transport planes that show themselves; adsb.fi
+    type: military_flights
+
+  fleet:                          # in which sea areas the US Navy is, from the weekly report of USNI News
+    type: fleet
+
+  air_emergencies:                # airliners that send an emergency code: followed until they land, with path and diversion
+    type: air_emergencies
+
+  airports_us:                    # delays, ground stops and closures at US airports
+    type: airports_us
+
+  weather:                        # temperature and rain in 165 places against earlier years, storms ahead; Open-Meteo, for private use
+    type: weather
+
+  reservoirs:                     # how much water Spain's river basins and Norway have, against earlier years
+    type: reservoirs
+
+  rivers:                         # water levels of Rhine, Elbe, Danube and Oder
+    type: rivers
+
+  rail:                           # disruptions of the railways in Switzerland and Belgium
+    type: rail
+
+  motorways:                      # closures and long jams on Germany's motorways
+    type: motorways
+
+  port_countries:                 # ships that call at all ports of a country, for every country with a coast, about a week late
+    type: port_countries
+  rivers_world:                   # water of 48 large rivers on all continents against earlier years, and what is expected; a model, Open-Meteo
+    type: rivers_world
+  trains:                         # how many trains are late or cancelled in the Netherlands, France, Spain, Finland, Poland and Bulgaria
+    type: trains
+  agenda:                         # known dates: economic calendar of the week, rocket launches
+    type: agenda
+
+  # --- your own places, and what people buy ---
+  own_regions:                    # rain, storms, heat and smog where your own places are; asks only if you added places on the page Connections, Your places
+    type: own_regions
+  heat_spots:                     # heat that satellites see at your own places, from NASA; asks only if you added places
+    type: heat_spots
+  travel_advice:                  # travel warnings of the German Foreign Office, and when they change
+    type: travel_advice
+  currencies:                     # 46 currencies of countries that make clothes and shoes, against the euro
+    type: currencies
+  eu_imports:                     # how many clothes and shoes the EU buys from whom and at what price, from Eurostat, monthly
+    type: eu_imports
+  shop_demand:                    # prices of clothes and what shops sell in ten countries, from Eurostat, monthly
+    type: shop_demand
+  app_ranks:                      # which shopping apps people load in ten countries, from Apple's list of the 100 most loaded
+    type: app_ranks
+
+  # --- who owns whom ---
+  ownership:                      # stakes and subsidiaries of listed companies, from Wikidata, renewed every two weeks
+    type: ownership
+  investors:                      # what 180 families, family offices and capital firms own, from Wikidata and the SEC, renewed once a quarter
+    type: investors
+  filings:                        # who bought more than 5% of a US-listed company, from the SEC
+    type: filings
+
+  # --- prices, ships and planes ---
+  listings:                       # large companies that were listed only recently; looks once a week
+    type: listings
+
+  power_prices:                   # wholesale electricity in about 30 European countries, today and tomorrow
+    type: power_prices
+
+  home_energy:                    # what households pay for electricity and gas in Europe, twice a year
+    type: home_energy
+
+  gas_storage:                    # how full Europe's gas storages are; needs a free key, see Settings, Other sources
+    type: gas_storage
+
+  fuel_prices:                    # petrol and diesel in the EU, weekly
+    type: fuel_prices
+
+  fred:                           # oil and gas on the world market, prices in the US
+    type: fred
+
+  flights:                        # route and position of flights that a story mentions
+    type: flights
+
+  ships:                          # all freighters, tankers and warships in the Baltic Sea, live; there is no free service for other seas
+    type: ships
+
+  # --- disasters and official warnings ---
+  disasters:                      # quakes, storms, floods worldwide, medium severity and above
+    type: gdacs
+    min_level: orange
+
+  earthquakes:
+    type: emsc
+    min_magnitude: 5.0
+
+  warnungen:                      # German civil protection warnings (NINA)
+    type: json_api
+    kind: records
+    url: https://warnung.bund.de/api31/mowas/mapData.json
+    fields: {key: id, text: i18nTitle.de, ts: startDate}
+    on_map: false
+
+  cert_bund:                      # German IT security advisories
+    type: rss
+    kind: records
+    interval: 600
+    on_map: false
+    feeds:
+      CERT-Bund: https://wid.cert-bund.de/content/public/securityAdvisory/rss
+
+  cisa:                           # US IT security advisories
+    type: rss
+    kind: records
+    interval: 900
+    on_map: false
+    feeds:
+      CISA: https://www.cisa.gov/cybersecurity-advisories/all.xml
+
+  exploited:                      # security holes that attackers really use, official US list
+    type: exploited
+    on_map: false
+
+  sec_filings:                    # US company announcements, high volume
+    type: rss
+    enabled: false
+    kind: records
+    interval: 300
+    on_map: false
+    feeds:
+      SEC 8-K: "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=100&output=atom"
+
+  # --- early signals ---
+  bluesky:
+    type: bluesky
+    languages: [en, de]
+    retention_hours: 6            # high volume; alerts keep their own copy of the evidence
+
+  wikipedia:
+    type: wikipedia
+    languages: [en, de]
+
+  google_trends:                  # what people search for on Google, in 45 countries
+    type: google_trends
+    retention_hours: 72
+    on_map: false
+
+  wiki_views:                     # which Wikipedia articles suddenly many people read, in 17 languages, once a day
+    type: wiki_views
+    retention_hours: 72
+    on_map: false
+
+  bluesky_trends:                 # topics that Bluesky lists as trending
+    type: bluesky_trends
+    on_map: false
+
+  mastodon_links:                 # news that many people share on Mastodon
+    type: mastodon_links
+    on_map: false
+
+  hacker_news:                    # early on tech and security stories
+    type: json_api
+    kind: trends
+    url: https://hn.algolia.com/api/v1/search
+    params: {tags: front_page, hitsPerPage: 50}
+    list: hits
+    fields: {key: objectID, text: title, url: url, ts: created_at_i}
+    on_map: false
+
+  polymarket:
+    type: polymarket
+    min_change: 0.10              # 10 points within an hour
+
+# Only needed if you want to change how sensitive the early signals are.
+# detector:
+#   warmup_hours: 24
+#   covered_outlets: 3
+#   social: {min_people: 20, min_score: 8}
+#   attention: {min_people: 5, min_score: 4}

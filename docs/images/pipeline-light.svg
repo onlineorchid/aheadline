@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 616" width="1254" height="616" role="img" aria-labelledby="t d" font-family="'Libre Franklin','Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">The way of a headline</title><desc id="d">Ten steps from a feed to your screen: ask, read, clean, translate, understand, group, bundle to topics, weigh, save, show. Measured values and searches join at step eight.</desc>
+<rect width="1254" height="616" fill="#ffffff"/>
+<rect x="24" y="84" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="38" y="109" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">1  Ask</text>
+<text x="38" y="131" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">when it is due and</text>
+<text x="38" y="150" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">polite, only for what</text>
+<text x="38" y="169" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">changed (ETag)</text>
+<rect x="274" y="84" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="288" y="109" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">2  Read</text>
+<text x="288" y="131" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">in the process Hands:</text>
+<text x="288" y="150" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">RSS, JSON, tables,</text>
+<text x="288" y="169" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">size limits</text>
+<path d="M230 142 L274 142" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M275 142l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="524" y="84" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="538" y="109" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">3  Clean</text>
+<text x="538" y="131" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">plain text, no</text>
+<text x="538" y="150" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">duplicates, nothing</text>
+<text x="538" y="169" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">too old</text>
+<path d="M480 142 L524 142" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M525 142l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="774" y="84" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="788" y="109" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">4  Translate</text>
+<text x="788" y="131" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">other languages, on</text>
+<text x="788" y="150" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">the Pi, if installed</text>
+<path d="M730 142 L774 142" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M775 142l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="1024" y="84" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="1038" y="109" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">5  Understand</text>
+<text x="1038" y="131" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">place, subject,</text>
+<text x="1038" y="150" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">companies, ships,</text>
+<text x="1038" y="169" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">planes, doubt words</text>
+<path d="M980 142 L1024 142" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M1025 142l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="24" y="314" width="206" height="116" rx="8" fill="#e3effc" stroke="#1668c7" stroke-width="2"/>
+<text x="38" y="339" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">6  Group</text>
+<text x="38" y="361" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">same rare words and</text>
+<text x="38" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">same place: one</text>
+<text x="38" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">story</text>
+<rect x="274" y="314" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="288" y="339" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">7  Bundle</text>
+<text x="288" y="361" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">stories of one</text>
+<text x="288" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">development: one</text>
+<text x="288" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">topic</text>
+<path d="M230 372 L274 372" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M275 372l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="524" y="314" width="206" height="116" rx="8" fill="#e3effc" stroke="#1668c7" stroke-width="2"/>
+<text x="538" y="339" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">8  Weigh</text>
+<text x="538" y="361" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">certainty from the</text>
+<text x="538" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">evidence, impact,</text>
+<text x="538" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">rising or not</text>
+<path d="M480 372 L524 372" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M525 372l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="774" y="314" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="788" y="339" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">9  Save</text>
+<text x="788" y="361" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">every 5 seconds,</text>
+<text x="788" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">one transaction,</text>
+<text x="788" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">SQLite</text>
+<path d="M730 372 L774 372" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M775 372l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<rect x="1024" y="314" width="206" height="116" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="1038" y="339" font-size="16" font-weight="700" text-anchor="start" fill="#0b161b">10  Show</text>
+<text x="1038" y="361" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">the desk calculates,</text>
+<text x="1038" y="380" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">the shelf hands out</text>
+<text x="1038" y="399" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">at once</text>
+<path d="M980 372 L1024 372" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M1025 372l-11.0 -5.5l0 11Z" fill="#1668c7"/>
+<path d="M1127 200 L1127 257 L127 257 L127 314" fill="none" stroke="#1668c7" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M127 315l-5.5 -11.0l11 0Z" fill="#1668c7"/>
+<text x="24" y="42" font-size="20" font-weight="700" text-anchor="start" fill="#0b161b">The way of a headline</text>
+<text x="24" y="64" font-size="14" font-weight="400" text-anchor="start" fill="#4c6069">from the feed to your screen, usually within the interval of the feed plus a few seconds</text>
+<rect x="462" y="500" width="330" height="92" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="476" y="525" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Not headlines, but signs</text>
+<text x="476" y="546" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">readings with their usual value, searches,</text>
+<text x="476" y="565" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">social posts, prices: they support or question</text>
+<path d="M627 500 L627 430" fill="none" stroke="#0b161b" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M627 429l5.5 11.0l-11 0Z" fill="#0b161b"/>
+<rect x="1024" y="500" width="206" height="92" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="1038" y="525" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Checked later</text>
+<text x="1038" y="546" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">claims and forecasts</text>
+<text x="1038" y="565" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">against what happened</text>
+<path d="M1127 430 L1127 500" fill="none" stroke="#13765a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M1127 501l-5.5 -11.0l11 0Z" fill="#13765a"/>
+<rect x="24" y="500" width="330" height="92" rx="8" fill="#ffffff" stroke="#9fb0b8" stroke-width="1.5"/>
+<text x="38" y="525" font-size="15" font-weight="700" text-anchor="start" fill="#0b161b">Your corrections</text>
+<text x="38" y="546" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">place, subject and companies: count at once</text>
+<text x="38" y="565" font-size="13.5" font-weight="400" text-anchor="start" fill="#4c6069">and stay, whatever the rules say</text>
+<path d="M127 500 L127 430" fill="none" stroke="#0b161b" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M127 429l5.5 11.0l-11 0Z" fill="#0b161b"/>
+</svg>

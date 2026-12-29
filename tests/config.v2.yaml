@@ -1,0 +1,201 @@
+# Your settings live in config.yaml, which setup.sh creates from this file.
+# You can change everything in the browser under Settings, or edit config.yaml by hand.
+# Secrets never go in here. Write ${MY_KEY} and set it as an environment variable.
+version: 2
+
+user_agent: "newsradar/0.2 (you@example.com)"     # your own email; required
+database: data/radar.db
+
+web:
+  enabled: true
+  port: 8080
+
+# How much each region counts when stories are ranked. 0 hides it from the ranking.
+regions:
+  north_america: 1.0
+  europe: 1.0
+  china: 1.0
+  middle_east: 0.8
+  asia_pacific: 0.7
+  latin_america: 0.6
+  africa: 0.5
+
+# An official record that contains one of these words alerts at once.
+watchlist: []
+
+stocks:
+  follow: []       # tickers to keep on top, e.g. [NVDA, SAP.DE]
+  extra: {}        # companies the built-in list lacks, e.g. {ABC.DE: [Company name, Other spelling]}
+
+# kind tells the program how to use a source:
+#   social, attention      many small events: look for bursts
+#   records, odds, trends  each item is a signal in itself
+#   news                   what is being reported
+# on_map: false keeps a source out of the stories and the map.
+
+sources:
+
+  # --- worldwide ---
+  gdelt:                          # articles from thousands of outlets, every 15 minutes
+    type: gdelt
+    kind: news
+    retention_hours: 48
+
+  gdelt_other_languages:          # the same for 65 other languages, headlines in the original
+    type: gdelt
+    enabled: false
+    kind: news
+    retention_hours: 48
+    url: https://data.gdeltproject.org/gdeltv2/lastupdate-translation.txt
+
+  news_us:
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      NPR: {url: "https://feeds.npr.org/1001/rss.xml", country: US}
+      CBS News: {url: "https://www.cbsnews.com/latest/rss/main", country: US}
+      New York Times: {url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", country: US}
+      ABC News: {url: "https://abcnews.go.com/abcnews/topstories", country: US}
+      Fox News: {url: "https://moxie.foxnews.com/google-publisher/latest.xml", country: US}
+      Politico: {url: "https://rss.politico.com/politics-news.xml", country: US}
+
+  news_europe:
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      BBC: https://feeds.bbci.co.uk/news/world/rss.xml
+      Guardian: https://www.theguardian.com/world/rss
+      DW: https://rss.dw.com/rdf/rss-en-all
+      France 24: https://www.france24.com/en/rss
+      Euronews: https://www.euronews.com/rss
+      Politico Europe: https://www.politico.eu/feed/
+      Kyiv Independent: {url: "https://kyivindependent.com/news-archive/rss/", country: UA}
+      Tagesschau: {url: "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml", country: DE}
+      Spiegel: {url: "https://www.spiegel.de/schlagzeilen/index.rss", country: DE}
+      Zeit: {url: "https://newsfeed.zeit.de/index", country: DE}
+      n-tv: {url: "https://www.n-tv.de/rss", country: DE}
+      Heise: https://www.heise.de/rss/heise-atom.xml
+
+  news_china:                     # CGTN is state media; SCMP and HKFP are based in Hong Kong
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      South China Morning Post: {url: "https://www.scmp.com/rss/91/feed", country: HK}
+      SCMP China: {url: "https://www.scmp.com/rss/4/feed", country: CN}
+      CGTN World: https://www.cgtn.com/subscribe/rss/section/world.xml
+      CGTN China: {url: "https://www.cgtn.com/subscribe/rss/section/china.xml", country: CN}
+      Hong Kong Free Press: {url: "https://hongkongfp.com/feed/", country: HK}
+
+  news_asia:
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      Japan Times: {url: "https://www.japantimes.co.jp/feed/", country: JP}
+      Yonhap: {url: "https://en.yna.co.kr/RSS/news.xml", country: KR}
+      Times of India: {url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", country: IN}
+      Channel NewsAsia: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"
+      Taipei Times: {url: "https://www.taipeitimes.com/xml/index.rss", country: TW}
+      ABC Australia: {url: "https://www.abc.net.au/news/feed/51120/rss.xml", country: AU}
+
+  news_middle_east:
+    type: rss
+    kind: news
+    interval: 600
+    feeds:
+      Al Jazeera: https://www.aljazeera.com/xml/rss/all.xml
+      Times of Israel: {url: "https://www.timesofisrael.com/feed/", country: IL}
+      Middle East Eye: https://www.middleeasteye.net/rss
+
+  news_latin_america:
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      MercoPress: https://en.mercopress.com/rss/
+      Buenos Aires Times: {url: "https://www.batimes.com.ar/feed", country: AR}
+      Mexico News Daily: {url: "https://mexiconewsdaily.com/feed/", country: MX}
+
+  news_africa:
+    type: rss
+    kind: news
+    interval: 900
+    feeds:
+      AllAfrica: https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf
+      Africanews: https://www.africanews.com/feed/rss
+
+  news_markets:                   # companies and markets
+    type: rss
+    kind: news
+    interval: 300
+    feeds:
+      WSJ Markets: https://feeds.content.dowjones.io/public/rss/RSSMarketsMain
+      CNBC: https://www.cnbc.com/id/100003114/device/rss/rss.html
+      NYT Business: https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+      Investing.com: https://www.investing.com/rss/news_25.rss
+
+  # --- disasters and official warnings ---
+  disasters:                      # quakes, storms, floods worldwide, medium severity and above
+    type: gdacs
+    min_level: orange
+
+  earthquakes:
+    type: emsc
+    min_magnitude: 5.0
+
+  warnungen:                      # German civil protection warnings (NINA)
+    type: json_api
+    kind: records
+    url: https://warnung.bund.de/api31/mowas/mapData.json
+    fields: {key: id, text: i18nTitle.de, ts: startDate}
+    on_map: false
+
+  cert_bund:                      # German IT security advisories
+    type: rss
+    kind: records
+    interval: 600
+    on_map: false
+    feeds:
+      CERT-Bund: https://wid.cert-bund.de/content/public/securityAdvisory/rss
+
+  sec_filings:                    # US company announcements, high volume
+    type: rss
+    enabled: false
+    kind: records
+    interval: 300
+    on_map: false
+    feeds:
+      SEC 8-K: "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=100&output=atom"
+
+  # --- early signals ---
+  bluesky:
+    type: bluesky
+    languages: [en, de]
+    retention_hours: 6            # high volume; alerts keep their own copy of the evidence
+
+  wikipedia:
+    type: wikipedia
+    languages: [en, de]
+
+  hacker_news:                    # early on tech and security stories
+    type: json_api
+    kind: trends
+    url: https://hn.algolia.com/api/v1/search
+    params: {tags: front_page, hitsPerPage: 50}
+    list: hits
+    fields: {key: objectID, text: title, url: url, ts: created_at_i}
+    on_map: false
+
+  polymarket:
+    type: polymarket
+    min_change: 0.10              # 10 points within an hour
+
+# Only needed if you want to change how sensitive the early signals are.
+# detector:
+#   warmup_hours: 24
+#   covered_outlets: 3
+#   social: {min_people: 20, min_score: 8}
+#   attention: {min_people: 5, min_score: 4}
